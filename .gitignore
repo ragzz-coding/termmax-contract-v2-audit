@@ -1,0 +1,27 @@
+# Local tooling / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Foundry / Node artifacts that must never land in outer research repo
+**/out/
+**/cache/
+**/broadcast/
+**/dependencies/
+**/node_modules/
+**/lcov.info
+**/coverage/
+
+# Keep local PoC scratch private by default patterns (tracked placeholders OK)
+local/**/out/
+local/**/cache/
+local/**/node_modules/

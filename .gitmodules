@@ -1,0 +1,3 @@
+[submodule "termmax-contract-v2"]
+	path = termmax-contract-v2
+	url = https://github.com/term-structure/termmax-contract-v2.git
