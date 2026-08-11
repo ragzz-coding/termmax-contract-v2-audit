@@ -1,0 +1,155 @@
+{
+  "cores": [
+    {
+      "name": "FactoryA",
+      "address": "0xC53aB74EeB5E818147eb6d06134d81D3AC810987",
+      "code_len": 3049,
+      "keccak": null,
+      "runtime_keccak": "0x477009430138585415775cca4c51c51bc5301e2225e7c430013c351a80e83a58",
+      "stripped_keccak": "0x392409a92cc4cc7cdac631765706cc40a57685aa482740a00456ac123b207a99"
+    },
+    {
+      "name": "FactoryB",
+      "address": "0xc1E9640F04B802Bbf0B02a4e9Fe394039AbE8B59",
+      "code_len": 4514,
+      "keccak": null,
+      "runtime_keccak": "0x9cd7e18faa65c837e7d1871687288ced8178d0160953afd8ad813d716ae4a081",
+      "stripped_keccak": "0xec5ff1d8e6113724de6c3304ce5cd805d53b85d27f414f151daf627d3b29ba07"
+    },
+    {
+      "name": "MarketImplA",
+      "address": "0x0a63f881db0C009272B980Fab80EAf666B6486bc",
+      "code_len": 15111,
+      "keccak": null,
+      "runtime_keccak": "0xbf91ed3663bb4acd69a0aee395d922ab0623efb7d4052bd533f21733ecfc02f6",
+      "stripped_keccak": "0x5cc0a80d2f9f9995c5301a693ef997e1d957947c8b5954edb27dc933c95d36a3"
+    },
+    {
+      "name": "MarketImplB",
+      "address": "0x37dD629c59ceE0e20d9d21ff582AD96E1A7A1625",
+      "code_len": 15084,
+      "keccak": null,
+      "runtime_keccak": "0x9c8980196686b725391cd44c2dff7e86fff6726e2f5f86dcc19540ece2317936",
+      "stripped_keccak": "0x317e5afbd9c91d6d1aed36b3095a320f173e8a5591183ee6ef8aa47f0f6dfaef"
+    },
+    {
+      "name": "VaultFactoryA",
+      "address": "0x5b8B26a6734B5eABDBe6C5A19580Ab2D0424f027",
+      "code_len": 1728,
+      "keccak": null,
+      "runtime_keccak": "0x13dea4761915b7aedf6adc525edd01cace46f1675f4a045d67b38196ab23309a",
+      "stripped_keccak": "0x4a9419186eff8e624be882a9feb40b2221247676e2342de1ecb5865b05ff2177"
+    },
+    {
+      "name": "VaultFactoryB",
+      "address": "0x5Ad6a60C71AE49e0e6DDb1a4CdC9a1B2a3D5F7d0",
+      "code_len": 3475,
+      "keccak": null,
+      "runtime_keccak": "0x9da25cc1e7cead88c9bb7248d07eae2d4f6b2c47774517c8971b90fb8cd05ec4",
+      "stripped_keccak": "0xbf436b3267aaf0deb6724254a9898b94da06631504c685e84db8e21f0b4d21d0"
+    },
+    {
+      "name": "VaultImplA",
+      "address": "0x9f1882FfBb007DD275C931ac302CfA97A4cEaa1D",
+      "code_len": 20887,
+      "keccak": null,
+      "runtime_keccak": "0xc29d3b170abda7aae8c6138f2d5e261475409e09fc77a372020024f6c573bc30",
+      "stripped_keccak": "0x6821f644b2f6f0152f131dd80a493ca36435e2e22600337c17984e9cc7939477"
+    },
+    {
+      "name": "VaultImplB",
+      "address": "0x4E2fE5F58df64368636DB6d9A9e728063585c78D",
+      "code_len": 21527,
+      "keccak": null,
+      "runtime_keccak": "0x29157d681378a03fd0084b85b9a06ac7414e4d92f991f7e90ca5d6c6862c6917",
+      "stripped_keccak": "0xb6303f93da02881f185ce97622085d5a327935cf6e765341fd9c9b6fcd4cae70"
+    },
+    {
+      "name": "RouterV2",
+      "address": "0x324596C1682a5675008f6e58F9C4E0A894b079c7",
+      "code_len": 130,
+      "keccak": null,
+      "runtime_keccak": "0x06e7e6c4a930ef184601fe82c7bcf49b25bd8e2572baf2c689208fe7b7e57af3",
+      "stripped_keccak": "0x3c04593ddc0d8247a804e8f554bee9d2e505540d3b0d4a567d4ff589c25498a6",
+      "eip1967_impl": "0xc98a609d29f0c0e4a66f6e6f1af422c1138d378c"
+    },
+    {
+      "name": "WhitelistManager",
+      "address": "0xB84f2a39b271D92586c61232a73ee1F7adFBf317",
+      "code_len": 130,
+      "keccak": null,
+      "runtime_keccak": "0x7a136beb48b88cd604decf383ae8b37c7623f7795d87be645fb547e565e059ae",
+      "stripped_keccak": "0x3c04593ddc0d8247a804e8f554bee9d2e505540d3b0d4a567d4ff589c25498a6",
+      "eip1967_impl": "0xaab05b7786af6e23a08a69f98a48c57fce54e6c3"
+    },
+    {
+      "name": "OracleAggB",
+      "address": "0x16110F65047a46D39FFEB3dadd61ed33ec9FaBC2",
+      "code_len": 3778,
+      "keccak": null,
+      "runtime_keccak": "0x9f3b3ec11f9e23c1eed97cd7e30c60dcf587435463713e1fd472b0fcde5f3f7f",
+      "stripped_keccak": "0xc546268680d4536938c241d6de79fb733b41dd72033389fc99b75a8083ccfe41"
+    },
+    {
+      "name": "TopMarketB_4a64",
+      "address": "0x4a640c87d048dbcdb1f27e1a5882fb7947446e7d",
+      "code_len": 45,
+      "keccak": null,
+      "runtime_keccak": "0xfc207c4ffac7535b667ec6f238482211e597f0972376061dbad6222d256afe11",
+      "stripped_keccak": "0xfc207c4ffac7535b667ec6f238482211e597f0972376061dbad6222d256afe11",
+      "note": "likely EIP-1167 clone of market impl; compare impl not clone"
+    },
+    {
+      "name": "TopMarketA_af75",
+      "address": "0xaf7560124faae12d4378ec030b7644f16b370ccc",
+      "code_len": 45,
+      "keccak": null,
+      "runtime_keccak": "0x30965a7ca32e7fe756fccbf70dd756febcc580f972da159fdd1b006a67f7565c",
+      "stripped_keccak": "0x30965a7ca32e7fe756fccbf70dd756febcc580f972da159fdd1b006a67f7565c",
+      "note": "likely EIP-1167 clone of market impl; compare impl not clone"
+    },
+    {
+      "name": "TMX_USDC",
+      "address": "0x984408C88a9B042BF3e2ddf921Cd1fAFB4b735D1",
+      "code_len": 45,
+      "keccak": null,
+      "runtime_keccak": "0xabeea6dd3dd8c4ef5d5622a82b4b6d87950921200c2aa2f9ec5bdde0119b765e",
+      "stripped_keccak": "0xabeea6dd3dd8c4ef5d5622a82b4b6d87950921200c2aa2f9ec5bdde0119b765e"
+    },
+    {
+      "name": "TMX_WETH",
+      "address": "0xDEB8a9C0546A01b7e5CeE8e44Fd0C8D8B96a1f6e",
+      "code_len": 45,
+      "keccak": null,
+      "runtime_keccak": "0xabeea6dd3dd8c4ef5d5622a82b4b6d87950921200c2aa2f9ec5bdde0119b765e",
+      "stripped_keccak": "0xabeea6dd3dd8c4ef5d5622a82b4b6d87950921200c2aa2f9ec5bdde0119b765e"
+    }
+  ],
+  "local_artifacts": {
+    "TermMaxMarketV2": {
+      "path": "termmax-contract-v2/out/TermMaxMarketV2.sol/TermMaxMarketV2.json",
+      "len": 15096,
+      "keccak": "0x883d892cbed5cc81e1c87aac4e69a9beb68a082c1d450da1a020adb7b1e8b80b",
+      "stripped_keccak": "0x93743c25312586cc387f07a4e6fbb24daab89cf0b988d7330b42f74929341c34"
+    },
+    "TermMaxFactoryV2": {
+      "path": "termmax-contract-v2/out/TermMaxFactoryV2.sol/TermMaxFactoryV2.json",
+      "len": 4514,
+      "keccak": "0x619f38f9daa0ea2ac8bb8f3ca47ca9a2e382de867395b48d9a7f7a499e9f97bd",
+      "stripped_keccak": "0xd2120fac5db930f4f5f07c693e4d70f5d16ce41b65513028a02958187d2b2fc5"
+    },
+    "TermMaxVaultV2": {
+      "path": "termmax-contract-v2/out/TermMaxVaultV2.sol/TermMaxVaultV2.json",
+      "len": 21552,
+      "keccak": "0xaaf8cfa2332e34cc2dcff4f3a1c70f07c30ada2523ce7a2be2d6369c86f03b32",
+      "stripped_keccak": "0xb10bfe2996953b7fc9c911234b7a2a791efc8465d2a33986d4c5e2f45c370f01"
+    },
+    "TermMaxVaultFactoryV2": {
+      "path": "termmax-contract-v2/out/TermMaxVaultFactoryV2.sol/TermMaxVaultFactoryV2.json",
+      "len": 3475,
+      "keccak": "0xe5ae8bbf9320affde760718496bb135652e819a6665e657e56b27214ae5d1647",
+      "stripped_keccak": "0x3529391d25a35a5c3f1f9564b2743db4a57f3e4ed9d20f3b2d554b830904265d"
+    }
+  },
+  "head": "e314f3f849577dfecd4614f148c4df81fdf8c72d"
+}
