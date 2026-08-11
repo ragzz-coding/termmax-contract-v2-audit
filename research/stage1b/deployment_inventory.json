@@ -1,0 +1,879 @@
+{
+  "schema": "termmax-stage1b-deployment-inventory-v1",
+  "captured_at_utc": "2026-08-11",
+  "submodule_head": "e314f3f849577dfecd4614f148c4df81fdf8c72d",
+  "scope_verdict": "SCOPE_NOT_YET_PINNED",
+  "stage2_authorized": false,
+  "immunefi": {
+    "program": "TermMax / Term Structure Labs",
+    "sc_asset": "https://github.com/term-structure/termmax-contract-v2",
+    "asset_description": "TermMax V2 smart contract. This is the most up-to-date contract and the primary contract to review.",
+    "commit_pin": null,
+    "address_pin": null,
+    "chain_pin": null
+  },
+  "ethereum_factory_reconciliation": {
+    "factory_candidate_A": {
+      "address": "0xC53aB74EeB5E818147eb6d06134d81D3AC810987",
+      "getVersion": "2.0.0",
+      "creation_tx": "0xf48f7ae35117748286b65c1de9bc33b3560531276ed8f099a585baec8c5d5567",
+      "creation_block": 23488634,
+      "creation_time_utc": "2025-10-02T07:32:35Z",
+      "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+      "market_implementation": "0x0a63f881db0C009272B980Fab80EAf666B6486bc",
+      "runtime_bytes": 3049,
+      "code_keccak": "0x477009430138585415775cca4c51c51bc5301e2225e7c430013c351a80e83a58",
+      "docs_listed": true,
+      "json_current": false,
+      "broadcast_created": true,
+      "verified": true,
+      "architecture": "VersionV2_2arg_constructor_no_whitelist",
+      "local_head_bytecode_match": false,
+      "plausibility": "Live documented Oct-2025 V2 factory generation; docs current; JSON superseded",
+      "confidence": "HIGH_live_MEDIUM_as_sole_bounty_target"
+    },
+    "factory_candidate_B": {
+      "address": "0xc1E9640F04B802Bbf0B02a4e9Fe394039AbE8B59",
+      "getVersion": "2.0.1",
+      "creation_tx": "0x5a7556646776b40c9a2ed4e47faae90747301de3a178d855901e5b60f3e47fe6",
+      "creation_block": 24876010,
+      "creation_time_utc": "2026-04-14T05:42:35Z",
+      "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+      "market_implementation": "0x37dD629c59ceE0e20d9d21ff582AD96E1A7A1625",
+      "gt_implement_GearingTokenWithERC20": "0x01D48188894E390D13e8C692BCEce0FAb335e0b5",
+      "runtime_bytes": 4514,
+      "code_keccak": "0x9cd7e18faa65c837e7d1871687288ced8178d0160953afd8ad813d716ae4a081",
+      "docs_listed": false,
+      "json_current": true,
+      "broadcast_created": false,
+      "verified": true,
+      "architecture": "VersionV2_0_1_3arg_constructor_with_whitelist",
+      "recorded_git_commit": "0x82afc5cf998559008bd5fc339dff30cbdf7d2e1f",
+      "recorded_git_commit_resolvable": false,
+      "local_head_bytecode_match": false,
+      "plausibility": "Live newer Apr-2026 V2 factory generation; repo JSON current; docs lag; source commit missing",
+      "confidence": "HIGH_live_MEDIUM_as_sole_bounty_target"
+    },
+    "paired": {
+      "vaultFactory_A": {
+        "address": "0x5b8B26a6734B5eABDBe6C5A19580Ab2D0424f027",
+        "getVersion": "2.0.0",
+        "creation_tx": "0xbb03c7bc84a3adc08becefb6dd316083f89bcda2ab670f5afa483bafbaddde5b",
+        "creation_block": 23488637,
+        "docs_listed": true,
+        "json_current": false
+      },
+      "vaultFactory_B": {
+        "address": "0x5Ad6a60C71AE49e0e6DDb1a4CdC9a1B2a3D5F7d0",
+        "getVersion": "2.0.1",
+        "creation_tx": "0x063432b0d5a1c63304e068528651f1bb9f063add9bc04cfadf8359b5f70cb591",
+        "creation_block": 24876015,
+        "docs_listed": false,
+        "json_current": true
+      },
+      "termMax4626Factory_docs": {
+        "address": "0xD594eb03a43b4974Aa7B32b5740cdeCe961151Fa",
+        "getVersion": "2.0.0"
+      },
+      "termMax4626Factory_json": {
+        "address": "0x8ec01a807D088845e5176c20A129ebF9A0101dD5",
+        "getVersion": "2.0.1"
+      },
+      "oracleAggregatorV2_docs": {
+        "address": "0xEDB5DFB6393551fAF499CF55494b1F6e44C2c612",
+        "getVersion": "2.0.0"
+      },
+      "oracleAggregatorV2_json": {
+        "address": "0x16110F65047a46D39FFEB3dadd61ed33ec9FaBC2",
+        "getVersion": "2.0.0"
+      },
+      "shared": {
+        "priceFeedFactoryV2": "0xFD9B5ee419C56f5ED3E86ba70953342906a7dE2B",
+        "whitelistManager": "0xB84f2a39b271D92586c61232a73ee1F7adFBf317",
+        "makerHelper": "0x513690136500dEc06553385f7a00b010455dce92",
+        "termMaxViewer": "0xf574c1d7C18E250c341bdFb478cafefcaCbAbF09",
+        "routerV1": "0xC47591F5c023e44931c78D5A993834875b79FB11",
+        "routerV2_json_only": "0x324596C1682a5675008f6e58F9C4E0A894b079c7"
+      },
+      "docs_vaults_live_assets_read_only": {
+        "TMX-USDC": {
+          "address": "0x984408C88a9B042BF3e2ddf921Cd1fAFB4b735D1",
+          "totalAssets": "7114479440"
+        },
+        "TMX-WETH": {
+          "address": "0xDEB8a9C0546A01b7e5CeE8e44Fd0C8D8B96a1f6e",
+          "totalAssets": "148044207810284320019"
+        }
+      }
+    }
+  },
+  "missing_commit_82afc5cf": {
+    "hash": "0x82afc5cf998559008bd5fc339dff30cbdf7d2e1f",
+    "present_local": false,
+    "present_github_api": false,
+    "present_remote_refs": false,
+    "appears_in_deployment_json": true,
+    "conclusion": "cannot_be_established_beyond_missing_from_public_history"
+  },
+  "networks": [
+    {
+      "network_folder": "arb-mainnet",
+      "environment": "mainnet",
+      "chain_id_assumed": 42161,
+      "docs_key": "arbitrum",
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "all-adapters.json",
+        "arb-mainnet-access-manager.json",
+        "arb-mainnet-core-v2.json",
+        "arb-mainnet-core.json",
+        "arb-mainnet-maker-helper.json",
+        "arb-mainnet-v2-aave-pools-1759404983.env",
+        "arb-mainnet-v2-markets-1759566742.env",
+        "arb-mainnet-v2-markets-1759566790.env",
+        "arb-mainnet-v2-markets-1760338083.env",
+        "arb-mainnet-v2-markets-1760338121.env",
+        "arb-mainnet-v2-markets-1761980434.env",
+        "arb-mainnet-v2-markets-1761980458.env",
+        "arb-mainnet-v2-vaults-1759407642.env",
+        "arb-mainnet-v2-vaults-1759407711.env",
+        "arb-mainnet-vault-TMX-USDC.json",
+        "arb-mainnet-vault-TMX-WETH.json",
+        "arb-mainnet-vault-TermMax USDC Vault.json",
+        "arb-mainnet-vault-TermMax WETH Vault.json",
+        "arb-mainnet-vault-factory-03JUN2025.json"
+      ],
+      "core_v2": {
+        "path": "termmax-contract-v2/deployments/arb-mainnet/arb-mainnet-core-v2.json",
+        "factoryV2": "0xcaF2632BdB12Aa20b17f3E80CeAF9781b4aD4F38",
+        "vaultFactoryV2": "0x85C5B725841bE392384aa7df599c00aE7516E4d3",
+        "priceFeedFactoryV2": "0x4aCDD5277c0B907Dd08025d922c50e94217560B9",
+        "termMax4626Factory": "0xF31De62B66E7D9F6F1d9B7bDFB3038F98B1840e4",
+        "whitelistManager": "0x7a571901687E7F30431B4E86bdd1baB6caE51D43",
+        "oracleAggregatorV2": "0xDF020051fc6f3378459bc9269372AA46fEEa77CA",
+        "routerV1": "0x7fa333b184868d88aC78a82eC06d5e87d4B0322E",
+        "routerV2": "0xCAa5689bfe6E1B9c79D7C44D9E4410f6BFb6c4b5",
+        "termMaxViewer": "0x012BFcbAC9EdEa04DFf07Cc61269E321f4595DfF",
+        "makerHelper": "0x1EE3fAc93F08F84107ce21FF5380314B5473Bf5c",
+        "marketViewer": "0x0000000000000000000000000000000000000000",
+        "swapAdapterV2": {
+          "uniswapV3AdapterV2": "0x0000000000000000000000000000000000000000",
+          "odosV2AdapterV2": "0x242CB48c78591058bB278008d96f6c1dd0f7a8c6",
+          "pendleSwapV3AdapterV2": "0xC7cdaD93bDcAFCC7b8f30c20B23b13E17147300D",
+          "vaultAdapterV2": "0x4961bC8E4B0b2be8c6dBE99d2d4647C27F62E4Cd",
+          "terminalVaultAdapter": "0x0000000000000000000000000000000000000000",
+          "termMaxSwapAdapter": "0x6Aa7148411001217f31d5AE96053E17A7f8ecE6A"
+        },
+        "gitBranch": "v2/deployment",
+        "gitCommitHash": "0x82afc5cf998559008bd5fc339dff30cbdf7d2e1f",
+        "gitCommitResolvableInPublicClone": false,
+        "deployedAt": "1776234071",
+        "blockNumber": "452661450",
+        "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+        "admin": "0x8409a9C1A911CED491892c5694E43994c9d47E8f"
+      },
+      "docs_factory_v2": "0x18b8A9433dBefcd15370F10a75e28149bcc2e301",
+      "factory_matches_docs": false,
+      "likely_status": "docs_vs_json_conflict_unresolved",
+      "confidence": "MEDIUM_artifact_LOW_scope"
+    },
+    {
+      "network_folder": "arb-sepolia",
+      "environment": "testnet",
+      "chain_id_assumed": 421614,
+      "docs_key": null,
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "arb-sepolia-access-manager.json",
+        "arb-sepolia-adapters-20250627.json",
+        "arb-sepolia-core-v2.json"
+      ],
+      "core_v2": {
+        "path": "termmax-contract-v2/deployments/arb-sepolia/arb-sepolia-core-v2.json",
+        "factoryV2": "0xd04B80Ec42EDA733A8bfAf14b38747c7f7C2830E",
+        "vaultFactoryV2": "0xC0339131b13cB78FC13Eee1F2f20aE2aE98F1d03",
+        "priceFeedFactoryV2": "0xb0Da0ea256917a320ae316d2E9d4995a709FcBb9",
+        "termMax4626Factory": "0x0000000000000000000000000000000000000000",
+        "whitelistManager": "0x0000000000000000000000000000000000000000",
+        "oracleAggregatorV2": "0x235f12Ac9B6947cAF234D78712a68941c30c0cdb",
+        "routerV1": null,
+        "routerV2": "0xE98B34359852A5bbC48C59AF5319Ae83961e74eD",
+        "termMaxViewer": "0x9B19B30771fc97CBD8e3A82289c22a7212066368",
+        "makerHelper": "0x34230231A3E309fa68d81ED6a0183282DD629859",
+        "marketViewer": "0xDafd984bBfD06c5D394a18E00727448cf8de6D8e",
+        "swapAdapterV2": {
+          "swapAdapter": "0x614eAFf71890b3C2677aDb111252EE1BE5A53EF7",
+          "termMaxSwapAdapter": "0x0000000000000000000000000000000000000000"
+        },
+        "gitBranch": "v2/deployment",
+        "gitCommitHash": "0xeb14854960f7fd9950deafa9fb61c17dcf67e3a8",
+        "gitCommitResolvableInPublicClone": "unknown",
+        "deployedAt": "1762590810",
+        "blockNumber": "9585067",
+        "deployer": "0xE355d5D8aa52EF0FbbD037C4a3C5E6Fd659cf46B",
+        "admin": "0x81f314f70702Bbe89FEd0F2cFe6841950275E0b7"
+      },
+      "docs_factory_v2": null,
+      "factory_matches_docs": null,
+      "likely_status": "testnet_record",
+      "confidence": "HIGH_as_testnet_artifact_LOW_as_bounty_target"
+    },
+    {
+      "network_folder": "b2-mainnet",
+      "environment": "mainnet",
+      "chain_id_assumed": 223,
+      "docs_key": "b2",
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "all-adapters.json",
+        "b2-mainnet-access-manager.json",
+        "b2-mainnet-b2-btc-usd-oracle-1771488914.json",
+        "b2-mainnet-b2-btc-usd-oracle-1771489124.json",
+        "b2-mainnet-core-v2.json"
+      ],
+      "core_v2": {
+        "path": "termmax-contract-v2/deployments/b2-mainnet/b2-mainnet-core-v2.json",
+        "factoryV2": "0x5BA2d33fB50d08D7755787E729183FedD6a3F3e7",
+        "vaultFactoryV2": "0x3Ebb9e9C855Bd03b275167DD2418193E3b69C22f",
+        "priceFeedFactoryV2": "0x502D706e01DE46C93CD4052c1402cd5151A589a3",
+        "termMax4626Factory": "0xBC60DCdD2A3A2d17A00d59492399330a97dd53Cb",
+        "whitelistManager": "0x03c4FCF963E5FBC0dC5851d2340624E70492acb9",
+        "oracleAggregatorV2": "0x3B798263e9eAE3254d86AC30b198F7AA2F82Fd82",
+        "routerV1": "0x3cb5fa87703c7165cc5f2087B3e80b58fb6d8CE8",
+        "routerV2": "0x830fBad7Cd1c3Cc5B693Dc64b985f2901B253C5B",
+        "termMaxViewer": "0x0d64B9feF3E1f599B88d29Edb54D2F9152CBE496",
+        "makerHelper": "0x2c5d576681d625ea9b6E9EE5d6A9159147328292",
+        "marketViewer": "0x103402aab421C668175946774020cf249df4f66C",
+        "swapAdapterV2": {
+          "uniswapV3AdapterV2": "0xBd795F755dbB5A5358D6c60AED53ceB486Fa8517",
+          "odosV2AdapterV2": "0x0000000000000000000000000000000000000000",
+          "pendleSwapV3AdapterV2": "0x0000000000000000000000000000000000000000",
+          "vaultAdapterV2": "0x4C6b0fA7f63383466fBa3466B7AF3ca91Ec815Ea",
+          "terminalVaultAdapter": "0x0000000000000000000000000000000000000000",
+          "termMaxSwapAdapter": "0x4dF00b86ceB111dD727c14942b5Fdab8A695cCD3"
+        },
+        "gitBranch": "v2/deployment",
+        "gitCommitHash": "0x82afc5cf998559008bd5fc339dff30cbdf7d2e1f",
+        "gitCommitResolvableInPublicClone": false,
+        "deployedAt": "1776234396",
+        "blockNumber": "31535305",
+        "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+        "admin": "0x0b379224A669a09dF8B028A2b41960f432Fae2A2"
+      },
+      "docs_factory_v2": "0x33931f3898EfB9A42B0D7CFfa9bb50A566A6b421",
+      "factory_matches_docs": false,
+      "likely_status": "docs_vs_json_conflict_unresolved",
+      "confidence": "MEDIUM_artifact_LOW_scope"
+    },
+    {
+      "network_folder": "base-mainnet",
+      "environment": "mainnet",
+      "chain_id_assumed": 8453,
+      "docs_key": "base",
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "all-adapters.json",
+        "base-mainnet-access-manager.json",
+        "base-mainnet-core-v2.json"
+      ],
+      "core_v2": {
+        "path": "termmax-contract-v2/deployments/base-mainnet/base-mainnet-core-v2.json",
+        "factoryV2": "0x08c50Bd46992d35694208eC3Cf1f1EDcE38f5fd1",
+        "vaultFactoryV2": "0x28e47A7d7E710d796DBAFd8081c052444deEcF10",
+        "priceFeedFactoryV2": "0x502D706e01DE46C93CD4052c1402cd5151A589a3",
+        "termMax4626Factory": "0x29a21589EFe51C6501D80e153d2DBE31e32D4940",
+        "whitelistManager": "0x33931f3898EfB9A42B0D7CFfa9bb50A566A6b421",
+        "oracleAggregatorV2": "0xC1114E635661d13137E642828f1Da71948B2CaaD",
+        "routerV1": "0x3cb5fa87703c7165cc5f2087B3e80b58fb6d8CE8",
+        "routerV2": "0x830fBad7Cd1c3Cc5B693Dc64b985f2901B253C5B",
+        "termMaxViewer": "0x0d64B9feF3E1f599B88d29Edb54D2F9152CBE496",
+        "makerHelper": "0x2c5d576681d625ea9b6E9EE5d6A9159147328292",
+        "marketViewer": "0x103402aab421C668175946774020cf249df4f66C",
+        "swapAdapterV2": {
+          "uniswapV3AdapterV2": "0x0000000000000000000000000000000000000000",
+          "odosV2AdapterV2": "0xFa8BE638a78fa426C4228Df1002fD54fA48A6CAF",
+          "pendleSwapV3AdapterV2": "0x2F5a0E23833C55C3B60b3c0a9926d37b49f2b152",
+          "vaultAdapterV2": "0xbb35188CD8Ba0A85ED8C8406187cA6443203423d",
+          "terminalVaultAdapter": "0x0000000000000000000000000000000000000000",
+          "termMaxSwapAdapter": "0x8b2ae4e2070b3E9bf9625FC61290700a2E24A808"
+        },
+        "gitBranch": "v2/deployment",
+        "gitCommitHash": "0x82afc5cf998559008bd5fc339dff30cbdf7d2e1f",
+        "gitCommitResolvableInPublicClone": false,
+        "deployedAt": "1776234229",
+        "blockNumber": "44722441",
+        "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+        "admin": "0x8409a9C1A911CED491892c5694E43994c9d47E8f"
+      },
+      "docs_factory_v2": null,
+      "factory_matches_docs": null,
+      "likely_status": "repo_only_no_docs_row",
+      "confidence": "LOW_scope"
+    },
+    {
+      "network_folder": "bera-mainnet",
+      "environment": "mainnet",
+      "chain_id_assumed": 80094,
+      "docs_key": "bera",
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "all-adapters.json",
+        "bera-mainnet-access-manager.json",
+        "bera-mainnet-beefy-share-price-feed-adapter.json",
+        "bera-mainnet-core-v2.json",
+        "bera-mainnet-core.json",
+        "bera-mainnet-v2-4626-pools-1761210069.env"
+      ],
+      "core_v2": {
+        "path": "termmax-contract-v2/deployments/bera-mainnet/bera-mainnet-core-v2.json",
+        "factoryV2": "0x2A15CC106bCa1Ee17a411d77A9C53eC3509d47C2",
+        "vaultFactoryV2": "0xd427EBAF1D269b397C454b22791b63534F1ae5B2",
+        "priceFeedFactoryV2": "0x5832Cc589550CDc56e8880861b165fCfa3C10366",
+        "termMax4626Factory": "0x493351BA2fA1c7629496ea312b947Ba1A18e162b",
+        "whitelistManager": "0x6Cf2B79D1A2173339399a3ecB44086327c9ce308",
+        "oracleAggregatorV2": "0xf5c6664c5b33e3FC16afA43621650652FcD85d65",
+        "routerV1": "0xb7634dB4f4710bb992118bC37d1F63e00e2704A4",
+        "routerV2": "0x0B30251FA697A39Fd41813b267b50F03414E82da",
+        "termMaxViewer": "0x37Ba9934aAbA7a49cC29d0952C6a91d7c7043dbc",
+        "makerHelper": "0xbb35188CD8Ba0A85ED8C8406187cA6443203423d",
+        "marketViewer": "0xFa8BE638a78fa426C4228Df1002fD54fA48A6CAF",
+        "swapAdapterV2": {
+          "uniswapV3AdapterV2": "0x0000000000000000000000000000000000000000",
+          "odosV2AdapterV2": "0x0000000000000000000000000000000000000000",
+          "pendleSwapV3AdapterV2": "0x93002b4E4894eDDB2fDdE5545f4C792624251b6E",
+          "vaultAdapterV2": "0x8Cf5139144b3B472d5A914E2aCe5Ae5c06dB11eE",
+          "terminalVaultAdapter": "0x0000000000000000000000000000000000000000",
+          "termMaxSwapAdapter": "0xFfa110A6b661f6a434DeD132168f6fa9f394B7cF"
+        },
+        "gitBranch": "v2/deployment",
+        "gitCommitHash": "0x82afc5cf998559008bd5fc339dff30cbdf7d2e1f",
+        "gitCommitResolvableInPublicClone": false,
+        "deployedAt": "1776234304",
+        "blockNumber": "19609794",
+        "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+        "admin": "0x8409a9C1A911CED491892c5694E43994c9d47E8f"
+      },
+      "docs_factory_v2": "0x4BC4F8f9B212B5a3F9f7Eeb35Ae1A91902670F7f",
+      "factory_matches_docs": false,
+      "likely_status": "docs_vs_json_conflict_unresolved",
+      "confidence": "MEDIUM_artifact_LOW_scope"
+    },
+    {
+      "network_folder": "bnb-mainnet",
+      "environment": "mainnet",
+      "chain_id_assumed": 56,
+      "docs_key": "bnb",
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "all-adapters.json",
+        "bnb-mainnet-TMX-1765777420.env",
+        "bnb-mainnet-access-manager.json",
+        "bnb-mainnet-alpha-markets-1762437655.env",
+        "bnb-mainnet-alpha-vaults-1762439382.env",
+        "bnb-mainnet-core-v2.json",
+        "bnb-mainnet-core.json",
+        "bnb-mainnet-maker-helper.json",
+        "bnb-mainnet-ondo-price-feed-adapter-factory.json",
+        "bnb-mainnet-v2-aave-pools-1759405795.env",
+        "bnb-mainnet-v2-oracles-1762673503.env"
+      ],
+      "core_v2": {
+        "path": "termmax-contract-v2/deployments/bnb-mainnet/bnb-mainnet-core-v2.json",
+        "factoryV2": "0x4a34b4cAaA6AD23B95d6ec6394472fbB857eB064",
+        "vaultFactoryV2": "0x310ec798C59894c0eC6ce5c18060f63a37592BC7",
+        "priceFeedFactoryV2": "0x353E129d2A949173E06eb0eE64557Dc37B3F68FD",
+        "termMax4626Factory": "0x68B6bD575cc2Aae19603Fa5609d8411ffa4B4aC3",
+        "whitelistManager": "0x6119E236d3798777A3f2553926070958DF5704F1",
+        "oracleAggregatorV2": "0x3e3C07Fa1e5255AAab334d5E9ABc61AbF0057F2C",
+        "routerV1": "0xb7634dB4f4710bb992118bC37d1F63e00e2704A4",
+        "routerV2": "0xFB0c46985d937C755265f697BC10AD3387Ae801a",
+        "termMaxViewer": "0x80906014B577AFd760528FA8B32304A49806580C",
+        "makerHelper": "0x066B5861d15261009a3bb48305770600E49745aB",
+        "marketViewer": "0x0000000000000000000000000000000000000000",
+        "swapAdapterV2": {
+          "uniswapV3AdapterV2": "0x0000000000000000000000000000000000000000",
+          "odosV2AdapterV2": "0x8DA157f56E279acc6d2CA897E8B1d7FFA8Cc2270",
+          "pendleSwapV3AdapterV2": "0x5cd23AEF6850af95b039e17baA8C13788DC6FE88",
+          "vaultAdapterV2": "0x6ece47d0606428b46b0CfED2E33Fab806Cc888dc",
+          "terminalVaultAdapter": "0x0000000000000000000000000000000000000000",
+          "termMaxSwapAdapter": "0x9a3fAdF7a1F7e897BA33BD48802cDDa446c4508E"
+        },
+        "gitBranch": "v2/deployment",
+        "gitCommitHash": "0x82afc5cf998559008bd5fc339dff30cbdf7d2e1f",
+        "gitCommitResolvableInPublicClone": false,
+        "deployedAt": "1776234144",
+        "blockNumber": "92629573",
+        "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+        "admin": "0x8409a9C1A911CED491892c5694E43994c9d47E8f"
+      },
+      "docs_factory_v2": "0xdffE6De6de1dB8e1B5Ce77D3222eba401C2573b5",
+      "factory_matches_docs": false,
+      "likely_status": "docs_vs_json_conflict_unresolved",
+      "confidence": "MEDIUM_artifact_LOW_scope"
+    },
+    {
+      "network_folder": "bnb-testnet",
+      "environment": "testnet",
+      "chain_id_assumed": 97,
+      "docs_key": null,
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "bnb-testnet-access-manager.json",
+        "bnb-testnet-adapters-20250627.json",
+        "bnb-testnet-core.json",
+        "bnb-testnet-vault-TMX-USDF-Vault.json"
+      ],
+      "core_v2": null,
+      "docs_factory_v2": null,
+      "factory_matches_docs": null,
+      "likely_status": null,
+      "confidence": null
+    },
+    {
+      "network_folder": "eth-mainnet",
+      "environment": "mainnet",
+      "chain_id_assumed": 1,
+      "docs_key": "ethereum",
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "all-adapters.json",
+        "eth-mainnet-PRE-TMX-1763610779.env",
+        "eth-mainnet-TMX-1762049471.env",
+        "eth-mainnet-access-manager.json",
+        "eth-mainnet-accumulated.json",
+        "eth-mainnet-core-v2.json",
+        "eth-mainnet-core.json",
+        "eth-mainnet-deth-price-feed-adapter.json",
+        "eth-mainnet-dusd-price-feed-adapter.json",
+        "eth-mainnet-maker-helper.json",
+        "eth-mainnet-ondo-price-feed-adapter-factory.json",
+        "eth-mainnet-pendle-swap-v3-adapter.json",
+        "eth-mainnet-ptreusde-spark-linear-adapter-1768967579.json",
+        "eth-mainnet-srusde-spark-linear-adapter-1761891191.json",
+        "eth-mainnet-uspc-price-feed-adapter.json",
+        "eth-mainnet-v2-4626-pools-1759759271.env",
+        "eth-mainnet-v2-4626-pools-1759759463.env",
+        "eth-mainnet-v2-4626-pools-1759827731.env",
+        "eth-mainnet-v2-4626-pools-1759827779.env",
+        "eth-mainnet-v2-4626-pools-1760342579.env",
+        "eth-mainnet-v2-4626-pools-1760342675.env",
+        "eth-mainnet-v2-4626-pools-1761557903.env",
+        "eth-mainnet-v2-4626-pools-1764680279.env",
+        "eth-mainnet-v2-aave-pools-1759404983.env",
+        "eth-mainnet-v2-aave-pools-1759827107.env",
+        "eth-mainnet-v2-aave-pools-1759827143.env",
+        "eth-mainnet-vault-factory.json"
+      ],
+      "core_v2": {
+        "path": "termmax-contract-v2/deployments/eth-mainnet/eth-mainnet-core-v2.json",
+        "factoryV2": "0xc1E9640F04B802Bbf0B02a4e9Fe394039AbE8B59",
+        "vaultFactoryV2": "0x5Ad6a60C71AE49e0e6DDb1a4CdC9a1B2a3D5F7d0",
+        "priceFeedFactoryV2": "0xFD9B5ee419C56f5ED3E86ba70953342906a7dE2B",
+        "termMax4626Factory": "0x8ec01a807D088845e5176c20A129ebF9A0101dD5",
+        "whitelistManager": "0xB84f2a39b271D92586c61232a73ee1F7adFBf317",
+        "oracleAggregatorV2": "0x16110F65047a46D39FFEB3dadd61ed33ec9FaBC2",
+        "routerV1": "0xC47591F5c023e44931c78D5A993834875b79FB11",
+        "routerV2": "0x324596C1682a5675008f6e58F9C4E0A894b079c7",
+        "termMaxViewer": "0xf574c1d7C18E250c341bdFb478cafefcaCbAbF09",
+        "makerHelper": "0x513690136500dEc06553385f7a00b010455dce92",
+        "marketViewer": "0x506a9Dd073D51FcC0BF96d26727928008c4C5Ba3",
+        "swapAdapterV2": {
+          "uniswapV3AdapterV2": "0x0000000000000000000000000000000000000000",
+          "odosV2AdapterV2": "0x7a9d038285aBf4B35906508821E5C3bB41493cf5",
+          "pendleSwapV3AdapterV2": "0xfaF7D0EE1300631f465fF8cA6ea332F9c5a27bbe",
+          "vaultAdapterV2": "0xf03f14d1c1672D9740E0B23c8Fe88dc25Ae4d463",
+          "terminalVaultAdapter": "0xCe02a0331b4a5483f01C9bB45ca206cC2FEd5B67",
+          "termMaxSwapAdapter": "0xd8a90e69aFa072B9ff33BbFdFf56767BE2028Dc9"
+        },
+        "gitBranch": "v2/deployment",
+        "gitCommitHash": "0x82afc5cf998559008bd5fc339dff30cbdf7d2e1f",
+        "gitCommitResolvableInPublicClone": false,
+        "deployedAt": "1776233891",
+        "blockNumber": "24883366",
+        "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+        "admin": "0x8409a9C1A911CED491892c5694E43994c9d47E8f"
+      },
+      "docs_factory_v2": "0xC53aB74EeB5E818147eb6d06134d81D3AC810987",
+      "factory_matches_docs": false,
+      "likely_status": "dual_live_factories_docsA_jsonB",
+      "confidence": "HIGH_conflict_observed",
+      "on_chain": {
+        "factory_candidate_A": {
+          "address": "0xC53aB74EeB5E818147eb6d06134d81D3AC810987",
+          "getVersion": "2.0.0",
+          "creation_tx": "0xf48f7ae35117748286b65c1de9bc33b3560531276ed8f099a585baec8c5d5567",
+          "creation_block": 23488634,
+          "creation_time_utc": "2025-10-02T07:32:35Z",
+          "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+          "market_implementation": "0x0a63f881db0C009272B980Fab80EAf666B6486bc",
+          "runtime_bytes": 3049,
+          "code_keccak": "0x477009430138585415775cca4c51c51bc5301e2225e7c430013c351a80e83a58",
+          "docs_listed": true,
+          "json_current": false,
+          "broadcast_created": true,
+          "verified": true,
+          "architecture": "VersionV2_2arg_constructor_no_whitelist",
+          "local_head_bytecode_match": false,
+          "plausibility": "Live documented Oct-2025 V2 factory generation; docs current; JSON superseded",
+          "confidence": "HIGH_live_MEDIUM_as_sole_bounty_target"
+        },
+        "factory_candidate_B": {
+          "address": "0xc1E9640F04B802Bbf0B02a4e9Fe394039AbE8B59",
+          "getVersion": "2.0.1",
+          "creation_tx": "0x5a7556646776b40c9a2ed4e47faae90747301de3a178d855901e5b60f3e47fe6",
+          "creation_block": 24876010,
+          "creation_time_utc": "2026-04-14T05:42:35Z",
+          "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+          "market_implementation": "0x37dD629c59ceE0e20d9d21ff582AD96E1A7A1625",
+          "gt_implement_GearingTokenWithERC20": "0x01D48188894E390D13e8C692BCEce0FAb335e0b5",
+          "runtime_bytes": 4514,
+          "code_keccak": "0x9cd7e18faa65c837e7d1871687288ced8178d0160953afd8ad813d716ae4a081",
+          "docs_listed": false,
+          "json_current": true,
+          "broadcast_created": false,
+          "verified": true,
+          "architecture": "VersionV2_0_1_3arg_constructor_with_whitelist",
+          "recorded_git_commit": "0x82afc5cf998559008bd5fc339dff30cbdf7d2e1f",
+          "recorded_git_commit_resolvable": false,
+          "local_head_bytecode_match": false,
+          "plausibility": "Live newer Apr-2026 V2 factory generation; repo JSON current; docs lag; source commit missing",
+          "confidence": "HIGH_live_MEDIUM_as_sole_bounty_target"
+        },
+        "paired": {
+          "vaultFactory_A": {
+            "address": "0x5b8B26a6734B5eABDBe6C5A19580Ab2D0424f027",
+            "getVersion": "2.0.0",
+            "creation_tx": "0xbb03c7bc84a3adc08becefb6dd316083f89bcda2ab670f5afa483bafbaddde5b",
+            "creation_block": 23488637,
+            "docs_listed": true,
+            "json_current": false
+          },
+          "vaultFactory_B": {
+            "address": "0x5Ad6a60C71AE49e0e6DDb1a4CdC9a1B2a3D5F7d0",
+            "getVersion": "2.0.1",
+            "creation_tx": "0x063432b0d5a1c63304e068528651f1bb9f063add9bc04cfadf8359b5f70cb591",
+            "creation_block": 24876015,
+            "docs_listed": false,
+            "json_current": true
+          },
+          "termMax4626Factory_docs": {
+            "address": "0xD594eb03a43b4974Aa7B32b5740cdeCe961151Fa",
+            "getVersion": "2.0.0"
+          },
+          "termMax4626Factory_json": {
+            "address": "0x8ec01a807D088845e5176c20A129ebF9A0101dD5",
+            "getVersion": "2.0.1"
+          },
+          "oracleAggregatorV2_docs": {
+            "address": "0xEDB5DFB6393551fAF499CF55494b1F6e44C2c612",
+            "getVersion": "2.0.0"
+          },
+          "oracleAggregatorV2_json": {
+            "address": "0x16110F65047a46D39FFEB3dadd61ed33ec9FaBC2",
+            "getVersion": "2.0.0"
+          },
+          "shared": {
+            "priceFeedFactoryV2": "0xFD9B5ee419C56f5ED3E86ba70953342906a7dE2B",
+            "whitelistManager": "0xB84f2a39b271D92586c61232a73ee1F7adFBf317",
+            "makerHelper": "0x513690136500dEc06553385f7a00b010455dce92",
+            "termMaxViewer": "0xf574c1d7C18E250c341bdFb478cafefcaCbAbF09",
+            "routerV1": "0xC47591F5c023e44931c78D5A993834875b79FB11",
+            "routerV2_json_only": "0x324596C1682a5675008f6e58F9C4E0A894b079c7"
+          },
+          "docs_vaults_live_assets_read_only": {
+            "TMX-USDC": {
+              "address": "0x984408C88a9B042BF3e2ddf921Cd1fAFB4b735D1",
+              "totalAssets": "7114479440"
+            },
+            "TMX-WETH": {
+              "address": "0xDEB8a9C0546A01b7e5CeE8e44Fd0C8D8B96a1f6e",
+              "totalAssets": "148044207810284320019"
+            }
+          }
+        }
+      }
+    },
+    {
+      "network_folder": "eth-sepolia",
+      "environment": "testnet",
+      "chain_id_assumed": 11155111,
+      "docs_key": null,
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "eth-sepolia-access-manager.json",
+        "eth-sepolia-adapters-20250627.json",
+        "eth-sepolia-core-v2.json",
+        "eth-sepolia-core.json",
+        "eth-sepolia-vault-TMX-USDC-Vault-07JUN2025.json"
+      ],
+      "core_v2": {
+        "path": "termmax-contract-v2/deployments/eth-sepolia/eth-sepolia-core-v2.json",
+        "factoryV2": "0x13cDDe670F74d5027F01eDde07de24eee74bbe0F",
+        "vaultFactoryV2": "0x7523760d616e6733e4152b20C53a757F5b623f76",
+        "priceFeedFactoryV2": "0x10472bFB7De778C9806CfBf6722359ae2285865c",
+        "termMax4626Factory": "0x407bCCee888215F2e60F5e1c40646C1568755113",
+        "whitelistManager": "0xC4128E226e1d309C80D1841da4FFEBb0a92Eb6AA",
+        "oracleAggregatorV2": "0x8e0eF9E4532DC6B5D8eA75E4366001fed6fDcB30",
+        "routerV1": "0x2F68071baC2bE3332c8107Dd15a76f7230F34013",
+        "routerV2": "0x2F68071baC2bE3332c8107Dd15a76f7230F34013",
+        "termMaxViewer": "0xA15F1317022971B4FEb9A981CCc77C06A24a0A7A",
+        "makerHelper": "0x7A89f7946Bbe98AEbE8A19d5dE14Fba3cCfC6f17",
+        "marketViewer": "0x0000000000000000000000000000000000000000",
+        "swapAdapterV2": {
+          "swapAdapter": "0x59017190342e00Fd7976997A3133c6C282699D85",
+          "termMaxSwapAdapter": "0x713AEe3a484813440450459dff4bD18575A23FA5"
+        },
+        "gitBranch": "v2/deployment",
+        "gitCommitHash": "0xef6aac99c8482c03ebc7ae94adf1838eae01d671",
+        "gitCommitResolvableInPublicClone": "unknown",
+        "deployedAt": "1776242748",
+        "blockNumber": "10663732",
+        "deployer": "0xE355d5D8aa52EF0FbbD037C4a3C5E6Fd659cf46B",
+        "admin": "0x81f314f70702Bbe89FEd0F2cFe6841950275E0b7"
+      },
+      "docs_factory_v2": null,
+      "factory_matches_docs": null,
+      "likely_status": "testnet_record",
+      "confidence": "HIGH_as_testnet_artifact_LOW_as_bounty_target"
+    },
+    {
+      "network_folder": "hyperevm-mainnet",
+      "environment": "mainnet",
+      "chain_id_assumed": 999,
+      "docs_key": null,
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "hyperevm-mainnet-access-manager.json",
+        "hyperevm-mainnet-core-v2.json",
+        "hyperevm-mainnet-core.json",
+        "hyperevm-mainnet-v2-markets-1760014514.env",
+        "hyperevm-mainnet-v2-markets-1760014581.env",
+        "hyperevm-mainnet-v2-markets-1760707468.env",
+        "hyperevm-mainnet-v2-markets-1760707541.env"
+      ],
+      "core_v2": {
+        "path": "termmax-contract-v2/deployments/hyperevm-mainnet/hyperevm-mainnet-core-v2.json",
+        "factoryV2": "0xC1Ce945e55506B384daDDEf48FA5A78554560ad3",
+        "vaultFactoryV2": "0xA0E0702b701cCaC329732Bb409681612f43E41AD",
+        "priceFeedFactoryV2": "0xbb35188CD8Ba0A85ED8C8406187cA6443203423d",
+        "termMax4626Factory": "0x0000000000000000000000000000000000000000",
+        "whitelistManager": "0x65fC69DE62E11592E8Acf57a0c97535209090Ef1",
+        "oracleAggregatorV2": "0x8b2ae4e2070b3E9bf9625FC61290700a2E24A808",
+        "routerV1": "0xAD4b718378A9B4144b1A549915D794D4d67523dB",
+        "routerV2": "0x0000000000000000000000000000000000000000",
+        "termMaxViewer": null,
+        "makerHelper": "0x4dF00b86ceB111dD727c14942b5Fdab8A695cCD3",
+        "marketViewer": "0xBd795F755dbB5A5358D6c60AED53ceB486Fa8517",
+        "swapAdapterV2": {
+          "uniswapV3AdapterV2": "0x0000000000000000000000000000000000000000",
+          "odosV2AdapterV2": "0x0000000000000000000000000000000000000000",
+          "pendleSwapV3AdapterV2": "0x0000000000000000000000000000000000000000",
+          "vaultAdapterV2": "0x0000000000000000000000000000000000000000",
+          "terminalVaultAdapter": "0x0000000000000000000000000000000000000000",
+          "termMaxSwapAdapter": "0x0000000000000000000000000000000000000000"
+        },
+        "gitBranch": "v2/deployment_v2_with_v1_router_and_adapters",
+        "gitCommitHash": "0xf8e51e161b39daa93addcd89d771395b970e44f0",
+        "gitCommitResolvableInPublicClone": "unknown",
+        "deployedAt": "1759987692",
+        "blockNumber": "15997130",
+        "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+        "admin": "0x586cD9E9D310e22D9f76c2447470A9D77d7935f1"
+      },
+      "docs_factory_v2": null,
+      "factory_matches_docs": null,
+      "likely_status": "repo_only_no_docs_row",
+      "confidence": "LOW_scope"
+    },
+    {
+      "network_folder": "hyperevm-testnet",
+      "environment": "testnet",
+      "chain_id_assumed": null,
+      "docs_key": null,
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "hyperevm-testnet-access-manager.json",
+        "hyperevm-testnet-core-v2.json"
+      ],
+      "core_v2": {
+        "path": "termmax-contract-v2/deployments/hyperevm-testnet/hyperevm-testnet-core-v2.json",
+        "factoryV2": "0x3b25e0b9AFff38620b7c070C0E21C49520F1933B",
+        "vaultFactoryV2": "0x8B212D2a4820d153e0Ee83402bCFC85cbE9E7f22",
+        "priceFeedFactoryV2": "0x1c15a7143944cb348C7B124234DD8837a8C18B0E",
+        "termMax4626Factory": "0x0000000000000000000000000000000000000000",
+        "whitelistManager": "0xd7eD0072B45ebdCB1CA181c0EA2a8Fc6D890F4DE",
+        "oracleAggregatorV2": "0x43D245c1106f38721A8bbd0022108DA02d8073a5",
+        "routerV1": null,
+        "routerV2": "0xA9DDED0C8018e0bA8Ce7143B877ff05A021F5415",
+        "termMaxViewer": null,
+        "makerHelper": "0xeAfaCE42A57ecC25386e3F27AC5711CCc2433a09",
+        "marketViewer": "0xA38B8b12d845338E7A87787cE7Fd751b3b9049E0",
+        "swapAdapterV2": {
+          "swapAdapter": "0xaf6EE971A822A2dee53e1Fa4d97439330CEf1d69",
+          "termMaxSwapAdapter": "0x25eD29Fe93eb598e9a323643A7E127Ac570b030D"
+        },
+        "gitBranch": "v2/deployment_v2_with_v1_router_and_adapters",
+        "gitCommitHash": "0x37017ab104b14fa1fc7248c0913f2125abaae01c",
+        "gitCommitResolvableInPublicClone": "unknown",
+        "deployedAt": "1759914478",
+        "blockNumber": "34381179",
+        "deployer": "0xE355d5D8aa52EF0FbbD037C4a3C5E6Fd659cf46B",
+        "admin": "0x81f314f70702Bbe89FEd0F2cFe6841950275E0b7"
+      },
+      "docs_factory_v2": null,
+      "factory_matches_docs": null,
+      "likely_status": "testnet_record",
+      "confidence": "HIGH_as_testnet_artifact_LOW_as_bounty_target"
+    },
+    {
+      "network_folder": "pharos-mainnet",
+      "environment": "mainnet",
+      "chain_id_assumed": null,
+      "docs_key": null,
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "all-adapters.json",
+        "pharos-mainnet-access-manager.json",
+        "pharos-mainnet-core-v2.json"
+      ],
+      "core_v2": {
+        "path": "termmax-contract-v2/deployments/pharos-mainnet/pharos-mainnet-core-v2.json",
+        "factoryV2": "0xEDC206E67eAc5C949c0a90A02E29B4b2791c8395",
+        "vaultFactoryV2": "0x5316b0d2Ee13C81E243226D6BB93CF29FBf95837",
+        "priceFeedFactoryV2": "0xb8682CCabbC7e14726b698e70396D2016b0EEFc0",
+        "termMax4626Factory": "0xBa38C4D39ECf8401d90e7469dc6eB438547caC81",
+        "whitelistManager": "0x145c46b7a1cEE0b44b816a15c2D6EB5c2A9D5adc",
+        "oracleAggregatorV2": "0x490df22f542e778fAfAB441beB19d358bE048A20",
+        "routerV1": "0x503F0828157F088420DEB26338f33c270C8E95f1",
+        "routerV2": "0xc56cF74254C5aDd64fa1198476233BEC1878145B",
+        "termMaxViewer": "0x0c30Bd74f891D88E69C07DEb5Ae9dA40C974BfeD",
+        "makerHelper": "0x09d0C75EEeDD8970857698144cAa19b15f1F501A",
+        "marketViewer": "0x57400bc0486b174972909D05A4097B7067ab761F",
+        "swapAdapterV2": {
+          "uniswapV3AdapterV2": "0x0000000000000000000000000000000000000000",
+          "odosV2AdapterV2": "0x0000000000000000000000000000000000000000",
+          "pendleSwapV3AdapterV2": "0x0000000000000000000000000000000000000000",
+          "vaultAdapterV2": "0x5B5788881d5f291c1c6b48C5231f4AA64635e5Bd",
+          "terminalVaultAdapter": "0x0000000000000000000000000000000000000000",
+          "termMaxSwapAdapter": "0xdE91aA25C3555be729a751eFcC836dd7F3446EFc"
+        },
+        "gitBranch": "v2/deployment",
+        "gitCommitHash": "0x82afc5cf998559008bd5fc339dff30cbdf7d2e1f",
+        "gitCommitResolvableInPublicClone": false,
+        "deployedAt": "1776234559",
+        "blockNumber": "5278169",
+        "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+        "admin": "0x96604e7D0961CB0B074101A2f720F78b06BCc7c3"
+      },
+      "docs_factory_v2": null,
+      "factory_matches_docs": null,
+      "likely_status": "repo_only_no_docs_row",
+      "confidence": "LOW_scope"
+    },
+    {
+      "network_folder": "plasma-mainnet",
+      "environment": "mainnet",
+      "chain_id_assumed": null,
+      "docs_key": null,
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "plasma-mainnet-access-manager.json"
+      ],
+      "core_v2": null,
+      "docs_factory_v2": null,
+      "factory_matches_docs": null,
+      "likely_status": null,
+      "confidence": null
+    },
+    {
+      "network_folder": "plasma-testnet",
+      "environment": "testnet",
+      "chain_id_assumed": null,
+      "docs_key": null,
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "plasma-testnet-access-manager.json"
+      ],
+      "core_v2": null,
+      "docs_factory_v2": null,
+      "factory_matches_docs": null,
+      "likely_status": null,
+      "confidence": null
+    },
+    {
+      "network_folder": "xlayer-mainnet",
+      "environment": "mainnet",
+      "chain_id_assumed": 196,
+      "docs_key": "xlayer",
+      "immunefi_explicitly_lists_network": false,
+      "immunefi_scope_note": "SC asset is GitHub repo only; no chain enumeration",
+      "files": [
+        "all-adapters.json",
+        "xlayer-mainnet-access-manager.json",
+        "xlayer-mainnet-core-v2.json"
+      ],
+      "core_v2": {
+        "path": "termmax-contract-v2/deployments/xlayer-mainnet/xlayer-mainnet-core-v2.json",
+        "factoryV2": "0x3d2C215DE72877c3611cD0A9D8d69f60f1a5dB93",
+        "vaultFactoryV2": "0xcA470095CC2D6aE6382c72bD235a2A5D7E80E1c1",
+        "priceFeedFactoryV2": "0x609F20ee24E10010A62970E1dAb7E2b84eD74CAb",
+        "termMax4626Factory": "0x3Ebb9e9C855Bd03b275167DD2418193E3b69C22f",
+        "whitelistManager": "0x41e1f213bF4aDA84a0D4E6A9b5E0F0a211F5A723",
+        "oracleAggregatorV2": "0x276C0E52508d94ff2D4106b1559c8c4Bc3a75dec",
+        "routerV1": "0xb0eCCbaD4b4cc190261c29C6E8d85bcF04284a8b",
+        "routerV2": "0xa50929A67daF9Ff3567e2Bb3411204A134f72546",
+        "termMaxViewer": "0xaaa2108dF9c3Aa4d358275340733476d139A1445",
+        "makerHelper": "0x830fBad7Cd1c3Cc5B693Dc64b985f2901B253C5B",
+        "marketViewer": "0x199aEA024372521CA01fdA03AEC0a8E3505Ea53a",
+        "swapAdapterV2": {
+          "uniswapV3AdapterV2": "0x0000000000000000000000000000000000000000",
+          "odosV2AdapterV2": "0x0000000000000000000000000000000000000000",
+          "pendleSwapV3AdapterV2": "0x0000000000000000000000000000000000000000",
+          "vaultAdapterV2": "0xC7dE1A55758bDBa5CC6b6f7535006eE1349A6d37",
+          "terminalVaultAdapter": "0x0000000000000000000000000000000000000000",
+          "termMaxSwapAdapter": "0x48bCd27e208dC973C3F56812F762077A90E88Cea"
+        },
+        "gitBranch": "v2/deployment",
+        "gitCommitHash": "0x82afc5cf998559008bd5fc339dff30cbdf7d2e1f",
+        "gitCommitResolvableInPublicClone": false,
+        "deployedAt": "1776234488",
+        "blockNumber": "57465452",
+        "deployer": "0x56E3665038C5F0b56Cc7D81aC66C86521274B251",
+        "admin": "0x8409a9C1A911CED491892c5694E43994c9d47E8f"
+      },
+      "docs_factory_v2": "0xFaD175CAf9B0Ac0EBca3B1816ec799884EB04B9c",
+      "factory_matches_docs": false,
+      "likely_status": "docs_vs_json_conflict_unresolved",
+      "confidence": "MEDIUM_artifact_LOW_scope"
+    }
+  ],
+  "v1_scope": "V1_SCOPE_UNRESOLVED",
+  "network_scope": "NETWORK_SCOPE_UNRESOLVED",
+  "audits_index": {
+    "official_repo": "https://github.com/term-structure/audits/tree/main/TermMax",
+    "files": [
+      "TermMax-ABDK-audit-report-Phase1-v2.pdf",
+      "TermMax-ABDK-audit-report-Phase2.pdf",
+      "TermMax-ABDK-audit-report-Phase3-v2.pdf",
+      "TermMax-ABDK-audit-report-TMX-v-1-0.pdf",
+      "TermMax-Cantina-competition-20250320.pdf"
+    ],
+    "abdk_mirror": "https://github.com/abdk-consulting/audits/tree/main/term_structure",
+    "cantina_portfolio": "https://cantina.xyz/portfolio/6f373ea8-adf6-45d2-8d72-a76fe5b7f21e",
+    "known_issues_public_list_extracted": false
+  }
+}
