@@ -1,0 +1,48 @@
+{
+  "router": "0x324596C1682a5675008f6e58F9C4E0A894b079c7",
+  "etherscan_tx_count": 132,
+  "etherscan_token_transfer_count_listed": 673,
+  "current_holdings": "etherscan shows $0 meaningful ERC20 (spam tokens only)",
+  "sampled_prod_txs": [
+    {
+      "tx": "0x003edfb0b8b83dd1dcc078399f518a110d7ca28c4ab470e5041f2d88e2822a9e",
+      "method": "swapTokens",
+      "block": 25644163,
+      "useBalanceOnchain": false,
+      "adapter": "termMaxSwapAdapter",
+      "residual_after": 0
+    },
+    {
+      "tx": "0xbb822e0d1cde3e15b824a9bf7dd8d57593a122f26755352679e74a6da24d1d88",
+      "method": "flashRepayFromColl",
+      "block": 25615588,
+      "okx_in_calldata": true,
+      "okx_approve_seen": "0x40aA958dd87FC8305b97f2BA922CDdCa374bcD7f",
+      "residual_after": 0,
+      "tokens_touched": [
+        "USDC",
+        "sUSDe",
+        "PT-sUSDE",
+        "GT"
+      ]
+    },
+    {
+      "tx": "0x10e9664634c764278f0f8c7af2caef411e6567c648836c39cc5120d1db2f2d5a",
+      "method": "swapAndRepay",
+      "block": 25669046,
+      "residual_after": 0,
+      "tokens_touched": [
+        "USDC",
+        "FT:USDC/ynRWAx"
+      ]
+    },
+    {
+      "tx": "0xf79707c014da3879377cd77b7f0ce3b0b0b50b670c35c3db53908311aeeeff15",
+      "method": "borrowTokenFromCollateral",
+      "block": 25731871,
+      "residual_after": 0
+    }
+  ],
+  "historical_usdc_weth_usdt_block_end_samples": "all zero in sampled blocks from ~24696192 to latest",
+  "verdict": "in-motion third-party funds proven; attacker-reachable at-rest third-party impact not proven"
+}
