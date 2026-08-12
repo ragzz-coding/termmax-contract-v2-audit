@@ -12,7 +12,7 @@
 
 ## Fork and target details
 - Fork RPC source type: public unauthenticated endpoint (`https://rpc.mevblocker.io`)
-- Fork block: `25730000`
+- Fork block: `25_730_000`
 - Router V2 proxy: `0x324596C1682a5675008f6e58F9C4E0A894b079c7`
 - OKX adapter (whitelisted): `0x8fE56ef6fD4f64dd2A0eB21FB634391890455f63`
 - Tokens: USDC (`tokenIn`), USDT (`tokenOut` placeholder)
@@ -38,7 +38,7 @@
 - Unusual but intended behavior: adapters are intended to execute swaps, but intended scope is bounded swap authority.
 - Unintended router-state authority: **yes** (caller controls external call target + approval target inside delegatecall context).
 - Attacker-controlled transfer authority: **yes** (malicious target uses router-granted allowance to transfer router-held funds).
-- Economic consequence: **yes** (victim-held value on router transferred to attacker).
+- Economic consequence: **yes** (router-held USDC transferred to attacker-controlled recipient).
 
 ## Invariant outcome
 Invariant from `C401_MODEL.md` was violated for `okxSwapAdapter`:

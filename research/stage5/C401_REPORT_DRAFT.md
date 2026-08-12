@@ -31,8 +31,20 @@ Router executes adapters via `delegatecall`, but `OkxSwapAdapter` accepts attack
    - `router.call(data)` with attacker-specified call target/data.
 5. Attacker-controlled target uses granted allowance to transfer router-held USDC.
 
+# Summary (canonical wording)
+An unprivileged caller can cause Router V2 to approve and call attacker-selected targets through the production-whitelisted OkxSwapAdapter delegatecall path, resulting in unauthorized transfer of router-held USDC.
+
 # Demonstrated impact
-In local-fork reproduction, an unprivileged caller causes unauthorized transfer of `500,000 USDC` from router-held balance to attacker.
+The local-fork PoC demonstrated transfer of `500,000 USDC` from the Router-held balance to the attacker-controlled recipient.
+
+# Demonstrated vs production implication
+**Demonstrated (local fork):**
+- `500,000 USDC` moved from Router V2 balance to attacker-controlled recipient via public `swapTokens` path.
+- PoC uses test-seeded router-held USDC; this establishes exploitability of the authority boundary, not a measured historical user loss.
+
+**Production implication (not quantified in this report):**
+- Any assets actually held by the vulnerable Router V2 and reachable through the same delegatecall/approval boundary may be exposed.
+- Real-world severity depends on whether and how much value sits on the Router at exploit time; this report does not claim `$500,000` of user loss occurred in production.
 
 # Why the attacker is unprivileged
 Exploit path uses public router function and does not require owner, admin, whitelist-management, or privileged role access by attacker.
