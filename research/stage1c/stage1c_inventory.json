@@ -1,0 +1,762 @@
+{
+  "stage": "1C",
+  "generated_at_utc": "2026-08-11",
+  "chain": "ethereum-mainnet",
+  "observation_block": 25734976,
+  "submodule_head": "e314f3f849577dfecd4614f148c4df81fdf8c72d",
+  "decision": "OPTION_A_PRODUCTION_TARGET_SUFFICIENTLY_IDENTIFIED",
+  "scope_pin_status": "SCOPE NOT YET PINNED",
+  "factories": {
+    "A": {
+      "address": "0xC53aB74EeB5E818147eb6d06134d81D3AC810987",
+      "version": "2.0.0",
+      "status": "ACTIVE_PRODUCTION",
+      "market_impl": "0x0a63f881db0C009272B980Fab80EAf666B6486bc",
+      "markets_created": 213,
+      "markets_after_B_deploy": 18,
+      "latest_market_block": 24975104,
+      "paired_vault_factory": "0x5b8B26a6734B5eABDBe6C5A19580Ab2D0424f027",
+      "vault_impl": "0x9f1882FfBb007DD275C931ac302CfA97A4cEaa1D",
+      "vaults_created": 31,
+      "economic_importance": "HIGH",
+      "confidence": "HIGH"
+    },
+    "B": {
+      "address": "0xc1E9640F04B802Bbf0B02a4e9Fe394039AbE8B59",
+      "version": "2.0.1",
+      "status": "ACTIVE_PRODUCTION",
+      "market_impl": "0x37dD629c59ceE0e20d9d21ff582AD96E1A7A1625",
+      "markets_created": 24,
+      "latest_market_block": 25594012,
+      "paired_vault_factory": "0x5Ad6a60C71AE49e0e6DDb1a4CdC9a1B2a3D5F7d0",
+      "vault_impl": "0x4E2fE5F58df64368636DB6d9A9e728063585c78D",
+      "vaults_created": 3,
+      "whitelist_manager": "0xB84f2a39b271D92586c61232a73ee1F7adFBf317",
+      "repo_json": "deployments/eth-mainnet/eth-mainnet-core-v2.json",
+      "recorded_git_commit": "82afc5cf998559008bd5fc339dff30cbdf7d2e1f",
+      "recorded_git_commit_resolvable": false,
+      "economic_importance": "HIGH",
+      "confidence": "HIGH"
+    }
+  },
+  "top_markets": [
+    {
+      "factory": "B",
+      "market": "0x4a640c87d048dbcdb1f27e1a5882fb7947446e7d",
+      "version": "2.0.1",
+      "collateral_symbol": "USPC",
+      "debt_symbol": "RLUSD",
+      "ft_supply": 11934656.612452153,
+      "debt_at_market": 0.3254100059503398,
+      "col_at_gt": 13974312.18638,
+      "gt_supply": 10,
+      "creation_block": 25326774,
+      "ft": "0x8e4e47e2e4bcc440b61fa094916395f7cb987d8b",
+      "xt": "0x67c136d9619e841b93d956477585d41b9eae8aaf",
+      "gt": "0x715bbef39f245af599fcec4abf7417f736a8a75f",
+      "collateral": "0xbf4e3fbe8b60062a00c7a6b1d97d0d49c2971a19",
+      "debt": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed"
+    },
+    {
+      "factory": "B",
+      "market": "0x163c7607d9838793af8db2c6940cf275d503b379",
+      "version": "2.0.1",
+      "collateral_symbol": "USPC",
+      "debt_symbol": "RLUSD",
+      "ft_supply": 8912116.11554471,
+      "debt_at_market": 3.63989179652193,
+      "col_at_gt": 11022995.707384,
+      "gt_supply": 16,
+      "creation_block": 25571135,
+      "ft": "0x00008dCd349d97BCcf35aDA6653e9937381dA1e2",
+      "xt": "0xbf079fDa90D3E2eD9c29f57F011baC3bAa8f658b",
+      "gt": "0xd4A3ac77FFe2220f2727C26234B00E5223Bad943",
+      "collateral": "0xbF4e3fbE8B60062A00C7a6B1D97d0d49c2971A19",
+      "debt": "0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD"
+    },
+    {
+      "factory": "A",
+      "market": "0xaf7560124faae12d4378ec030b7644f16b370ccc",
+      "version": "2.0.0",
+      "collateral_symbol": "PT-USDat-27AUG2026",
+      "debt_symbol": "USDC",
+      "ft_supply": 663080.544186,
+      "debt_at_market": 200081.578086,
+      "col_at_gt": 823516.08,
+      "gt_supply": 3,
+      "creation_block": 24934117,
+      "ft": "0x38F2DD8c723130922BAB6d10cA7E7aBc5b49946E",
+      "xt": "0xe387Af001B7e121f067C6aA2D9CDe45c06a48Fca",
+      "gt": "0x0f87F35016dDc42f4985b8aeF34926515cC1dBeC",
+      "collateral": "0x1D69402390657308C91179aa184bF992908c1e08",
+      "debt": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    {
+      "factory": "A",
+      "market": "0x776b9a6200c0f29b6c862e4d8e38a99ac3272110",
+      "version": "2.0.0",
+      "collateral_symbol": "ynRWAx",
+      "debt_symbol": "USDC",
+      "ft_supply": 290403.257358,
+      "debt_at_market": 53540.897568,
+      "col_at_gt": 344868.645520041,
+      "gt_supply": 5,
+      "creation_block": 24380497,
+      "ft": "0xEC718685623b912eF8C308EA537E2bee61377892",
+      "xt": "0x085E72a95B12E96619cc3595d81d691E4FC19DD1",
+      "gt": "0x124B5AD9F156605e0c943687ca4b5548c6C9449f",
+      "collateral": "0x01Ba69727E2860b37bc1a2bd56999c1aFb4C15D8",
+      "debt": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    {
+      "factory": "B",
+      "market": "0xf61d02ae5d19fa11fc825dc565cfaf264720f6c4",
+      "version": "2.0.1",
+      "collateral_symbol": "PT-srUSDat-27AUG2026",
+      "debt_symbol": "USDC",
+      "ft_supply": 275884.463622,
+      "debt_at_market": 0.0,
+      "col_at_gt": 328139.131916,
+      "gt_supply": 2,
+      "creation_block": 25184458,
+      "ft": "0x661ac78bab47907a7c76b7cf2eb76fcff124a381",
+      "xt": "0xfd4d35ef0c996e3ec9780cffae8bc0c054aa4da6",
+      "gt": "0xd58dd7cd72aea98fdaafbc4a965f4fcc49c68859",
+      "collateral": "0x2d433b943fb8c015ae409444b7f960ed288082b4",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+    },
+    {
+      "factory": "A",
+      "market": "0x1f5feef78d7186a718f779a4282cad33d43825e5",
+      "version": "2.0.0",
+      "collateral_symbol": "PT-RLP-9APR2026",
+      "debt_symbol": "USDC",
+      "ft_supply": 21842.088339,
+      "debt_at_market": 10987.450343,
+      "col_at_gt": 12635.761916,
+      "gt_supply": 2,
+      "creation_block": 24279920,
+      "ft": "0xb44f795ef22e5Cf3dF69CdAC7cb6E7E91A597028",
+      "xt": "0xB735e62b0E988c4060BCd6DfeD44d1a42A6154bD",
+      "gt": "0xbEabD241853B217660788694125e1809465d6393",
+      "collateral": "0x29fD7180E5cCEd14Ad148c7997e6B6857a8BE86e",
+      "debt": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    {
+      "factory": "A",
+      "market": "0xcdaa56ffefe38e83270a6e04f9190343aaa99c2c",
+      "version": "2.0.0",
+      "collateral_symbol": "PT-reUSD-25JUN2026",
+      "debt_symbol": "USDC",
+      "ft_supply": 16777.245346,
+      "debt_at_market": 16777.245347,
+      "col_at_gt": 0.0,
+      "gt_supply": 0,
+      "creation_block": 24172398,
+      "ft": "0x16F46aD13963C445D6017E4616eCB6dcb01C7f6c",
+      "xt": "0x91E67514226cd6BD51021C3157DAf4f9c38d3139",
+      "gt": "0xFb550FDdc4578129526568e2d941102d69Bda8C4",
+      "collateral": "0x3EAA0F0f0A5d3D595ae4e4b0D27f439d01c3E7b2",
+      "debt": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    {
+      "factory": "A",
+      "market": "0x4036493e7c6635cf0689e229b05dbab85e5b25c3",
+      "version": "2.0.0",
+      "collateral_symbol": "USPC",
+      "debt_symbol": "RLUSD",
+      "ft_supply": 8176.05453488659,
+      "debt_at_market": 8176.054534886592,
+      "col_at_gt": 0.0,
+      "gt_supply": 0,
+      "creation_block": 24975104,
+      "ft": "0x08aa06Acb980eFAE7352Cf566764ed81aE1892E9",
+      "xt": "0x1fc688f2F2F59Ec1A2BEAa6cc29906b66859Dc3c",
+      "gt": "0xC58B253a954B36195f587036C46Ec6098F77eA7e",
+      "collateral": "0xbF4e3fbE8B60062A00C7a6B1D97d0d49c2971A19",
+      "debt": "0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD"
+    },
+    {
+      "factory": "A",
+      "market": "0xcb81fc813e09d090781305ba71f0075c01a3a762",
+      "version": "2.0.0",
+      "collateral_symbol": "sUSDe",
+      "debt_symbol": "USDC",
+      "ft_supply": 2928.342217,
+      "debt_at_market": 2928.342218,
+      "col_at_gt": 0.0,
+      "gt_supply": 0,
+      "creation_block": 24128963,
+      "ft": "0x950cb3934b261Dc87d96E2A46E37E81c7aB27Fa6",
+      "xt": "0xa0f4025653bFf0bB1D8aa7Cbb0147b5E1C87F7EA",
+      "gt": "0x9a41459E256998616A68261F4EAB5DaD38DcE06D",
+      "collateral": "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+      "debt": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    {
+      "factory": "A",
+      "market": "0x5e4c27280f25fa416e47a150e95c0b517e6d7157",
+      "version": "2.0.0",
+      "collateral_symbol": "PT-apxUSD-18JUN2026",
+      "debt_symbol": "USDC",
+      "ft_supply": 1975.972147,
+      "debt_at_market": 1975.972148,
+      "col_at_gt": 0.0,
+      "gt_supply": 0,
+      "creation_block": 24946514,
+      "ft": "0x594Fa0cE05CA84CDD0613a00109511E2c12c119E",
+      "xt": "0x853021f0C9bC930ff83029360F2ED453d15E8332",
+      "gt": "0x3d2CACa6562fc42a4C6e282AFD9aBD4e32d8207A",
+      "collateral": "0x92a6A01B07984de46c24E8EBa248449beB8B1dCB",
+      "debt": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    {
+      "factory": "A",
+      "market": "0xd7e6c4fd81b72449ba2bb4cc4ca6670b31189f49",
+      "version": "2.0.0",
+      "collateral_symbol": "wstrBTC",
+      "debt_symbol": "USDC",
+      "ft_supply": 1050.170892,
+      "debt_at_market": 1050.168939,
+      "col_at_gt": 2.1e-07,
+      "gt_supply": 1,
+      "creation_block": 24036624,
+      "ft": "0xF768A16a6B89e2BAa23008EB3f1F75a9B55D2094",
+      "xt": "0xfe2fB024a10cda71fc95650b8E87F746A19E7d83",
+      "gt": "0xe5a490b3438B213BB65971c4344e68F59dbFafc1",
+      "collateral": "0xA3Ca88cfb7bBe9CfBd47df053ffA2130C7E6f770",
+      "debt": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    {
+      "factory": "A",
+      "market": "0xc03c089da25171c6a57e78618f58a3a82a1130a5",
+      "version": "2.0.0",
+      "collateral_symbol": "PT-USDG-28MAY2026",
+      "debt_symbol": "USDC",
+      "ft_supply": 773.144894,
+      "debt_at_market": 773.144895,
+      "col_at_gt": 0.0,
+      "gt_supply": 0,
+      "creation_block": 24817135,
+      "ft": "0x6f994cd715533e113C917F4978baEC6153109f20",
+      "xt": "0xB810a2AD7375430D083C20e292d42301DF01659f",
+      "gt": "0xcFA06446A73d1F25A0E5B506E67b98c14614f451",
+      "collateral": "0x9db38D74a0D29380899aD354121DfB521aDb0548",
+      "debt": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    {
+      "factory": "A",
+      "market": "0x22b4125cb0f2a87501b8897c23c3ecbe79bf6bc2",
+      "version": "2.0.0",
+      "collateral_symbol": "PT-tUSDe-18DEC2025",
+      "debt_symbol": "USDC",
+      "ft_supply": 602.948966,
+      "debt_at_market": 602.948967,
+      "col_at_gt": 0.0,
+      "gt_supply": 0,
+      "creation_block": 23504429,
+      "ft": "0xDF876F94f35A946a867CA25AA231Fa42638E77Ed",
+      "xt": "0xC8d1E337e8674bdB9c9F2e53bD4b1afab550743d",
+      "gt": "0xB5308DC6451A314c26893cc491f72De3Dc4cEe7F",
+      "collateral": "0x1135b22d6e8FD0809392478eEDcd8c107dB6aF9D",
+      "debt": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    {
+      "factory": "A",
+      "market": "0x591f1c49dbcc5f48d90020475ff12bcd67512b06",
+      "version": "2.0.0",
+      "collateral_symbol": "PT-sYUSD-18DEC2025",
+      "debt_symbol": "USDC",
+      "ft_supply": 566.266132,
+      "debt_at_market": 566.266138,
+      "col_at_gt": 0.0,
+      "gt_supply": 0,
+      "creation_block": 23726859,
+      "ft": "0xA3c50720d7c219b904e6730C7624EBF5259d632e",
+      "xt": "0x5320c1D86bbc98eE14F16c198E122C9cAf73F7e8",
+      "gt": "0xEc09FD2D22cb481ba906798453a67f4b3D6f6dE9",
+      "collateral": "0xCba36cE5f16Fdf8Be5177A3CCBbb5580a573226A",
+      "debt": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    {
+      "factory": "A",
+      "market": "0xa4ad55b490637dabfe529b6df732cc6d90915beb",
+      "version": "2.0.0",
+      "collateral_symbol": "PT-mEDGE-29JAN2026",
+      "debt_symbol": "USDC",
+      "ft_supply": 317.821732,
+      "debt_at_market": 317.821733,
+      "col_at_gt": 0.0,
+      "gt_supply": 0,
+      "creation_block": 23967439,
+      "ft": "0x78Db350867c82276ffe10901ac83cb8131c3a675",
+      "xt": "0x49C85a6F653445e5a30D534aB15D4b78bd8E1b61",
+      "gt": "0xAb587c16fcc977d6ab48686d5109B58B7d06d042",
+      "collateral": "0x9a34eB848C06d438d8747060A383dd13cFf33317",
+      "debt": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    }
+  ],
+  "top_vaults": [
+    {
+      "vault": "0x7a84fcb839beb377861001c6339a986b9e6d6d68",
+      "symbol": "TMKR-RLUSD",
+      "factory_parent": "VA",
+      "totalAssets": 20716243162118037490251329,
+      "asset": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 24338283
+    },
+    {
+      "vault": "0xdeb8a9c0546a01b7e5cee8e44fd0c8d8b96a1f6e",
+      "symbol": "TMX-WETH",
+      "factory_parent": "DOCS",
+      "totalAssets": 148044207810284320019,
+      "asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "getVersion": null,
+      "clone_impl": "0x6ac78b7d787b5ddde1b342a1346fb545acf44e01",
+      "creation_block": null
+    },
+    {
+      "vault": "0x95fb87609f80c47e3102b976455023d2b9be9b8f",
+      "symbol": "TermMax-WETH-Vault-V2",
+      "factory_parent": "VA",
+      "totalAssets": 21839865183148279586,
+      "asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 23490023
+    },
+    {
+      "vault": "0xf488ccdf04079cc03183cdb6a147d12cf97f9317",
+      "symbol": "TermMax-USDC-Vault-V2",
+      "factory_parent": "VA",
+      "totalAssets": 3347616166406,
+      "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 23490022
+    },
+    {
+      "vault": "0x17337c22cf8b7c1b6fc86f0ef7fcf05a7fa93f48",
+      "symbol": "TMX-HCL-USDC",
+      "factory_parent": "VA",
+      "totalAssets": 674549932236,
+      "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 23516443
+    },
+    {
+      "vault": "0xbbf747e83f2f1650f7b303f6166fc3fe8a5b0ce5",
+      "symbol": "EDGE-USDC",
+      "factory_parent": "VA",
+      "totalAssets": 10531198487,
+      "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 23540487
+    },
+    {
+      "vault": "0x984408c88a9b042bf3e2ddf921cd1fafb4b735d1",
+      "symbol": "TMX-USDC",
+      "factory_parent": "DOCS",
+      "totalAssets": 7114479440,
+      "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "getVersion": null,
+      "clone_impl": "0x6ac78b7d787b5ddde1b342a1346fb545acf44e01",
+      "creation_block": null
+    },
+    {
+      "vault": "0xe3662545b96032858c72d89a124bf62c6d3a5f5c",
+      "symbol": "TMLO-USDC",
+      "factory_parent": "VA",
+      "totalAssets": 7081591613,
+      "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 24374956
+    },
+    {
+      "vault": "0x7fb02aea6f04d44a61e413fa220caf18dcd626fb",
+      "symbol": "tmXAUt-XAUE",
+      "factory_parent": "VA",
+      "totalAssets": 5852437094,
+      "asset": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 24832207
+    },
+    {
+      "vault": "0x18d91b5e3218ab16ef86fb7cb054cb48ba1e8b8e",
+      "symbol": "AP-USDU",
+      "factory_parent": "VA",
+      "totalAssets": 512067651,
+      "asset": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 23524961
+    },
+    {
+      "vault": "0xad58811276a0b9fb842e860774793a9663094879",
+      "symbol": "TMUR-USDC",
+      "factory_parent": "VA",
+      "totalAssets": 292082920,
+      "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 23567600
+    },
+    {
+      "vault": "0x7ff1f331af4a90f6b14f57cb24977f74be3ff31d",
+      "symbol": "TMKR-USDC",
+      "factory_parent": "VA",
+      "totalAssets": 201100000,
+      "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 23567605
+    },
+    {
+      "vault": "0x5b98e87312487a9e09365e63dac4bdbbf9569c2f",
+      "symbol": "TMX-InfiniFi-USDC",
+      "factory_parent": "VA",
+      "totalAssets": 183569158,
+      "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 23574673
+    },
+    {
+      "vault": "0x97263e74912e19176a34ab32871a873a395487d9",
+      "symbol": "TMMZV2-USDC",
+      "factory_parent": "VA",
+      "totalAssets": 5199499,
+      "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 23883788
+    },
+    {
+      "vault": "0x394ec054e8275c40c45f116683f250a3e40ea34d",
+      "symbol": "TMMZEX-USDC",
+      "factory_parent": "VA",
+      "totalAssets": 5100000,
+      "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "getVersion": "2.0.0",
+      "clone_impl": "0x9f1882ffbb007dd275c931ac302cfa97a4ceaa1d",
+      "creation_block": 24036283
+    }
+  ],
+  "vault_asset_sums_approx": {
+    "USDC": 4047580.520759,
+    "WETH": 169.8840729934326,
+    "RLUSD": 20716243.162118036
+  },
+  "docs_tmx_vaults": {
+    "TMX-USDC": {
+      "address": "0x984408C88a9B042BF3e2ddf921Cd1fAFB4b735D1",
+      "clone_impl": "0x6ac78b7d787b5ddde1b342a1346fb545acf44e01",
+      "factory_parent": "NEITHER_VA_NOR_VB",
+      "creator": "0x01D8C1e0584751085a876892151Bf8490e862E3E",
+      "totalAssets_USDC": 7114.47944,
+      "status": "FUNDED_LEGACY_LINEAGE"
+    },
+    "TMX-WETH": {
+      "address": "0xDEB8a9C0546A01b7e5CeE8e44Fd0C8D8B96a1f6e",
+      "clone_impl": "0x6ac78b7d787b5ddde1b342a1346fb545acf44e01",
+      "factory_parent": "NEITHER_VA_NOR_VB",
+      "creator": "0x01D8C1e0584751085a876892151Bf8490e862E3E",
+      "totalAssets_WETH": 148.044,
+      "status": "FUNDED_LEGACY_LINEAGE"
+    }
+  },
+  "activity_sample": {
+    "cur": 25734976,
+    "activity": [
+      {
+        "factory": "B",
+        "market": "0x4a640c87d048dbcdb1f27e1a5882fb7947446e7d",
+        "name": "USPC/RLUSD",
+        "ft": "0x8e4e47e2e4bcc440b61fa094916395f7cb987d8b",
+        "gt": "0x715bbef39f245af599fcec4abf7417f736a8a75f",
+        "ft_xfer_30k": 0,
+        "ft_xfer_30k_latest": null,
+        "gt_repay_30k": 0,
+        "gt_repay_30k_latest": null,
+        "ft_xfer_200k": 53,
+        "ft_xfer_200k_latest": 25623904,
+        "gt_repay_200k": 8,
+        "gt_repay_200k_latest": 25623904
+      },
+      {
+        "factory": "B",
+        "market": "0x163c7607d9838793af8db2c6940cf275d503b379",
+        "name": "USPC/RLUSD-2",
+        "ft": "0x00008dcd349d97bccf35ada6653e9937381da1e2",
+        "gt": "0xd4a3ac77ffe2220f2727c26234b00e5223bad943",
+        "ft_xfer_30k": 0,
+        "ft_xfer_30k_latest": null,
+        "gt_repay_30k": 0,
+        "gt_repay_30k_latest": null,
+        "ft_xfer_200k": 134,
+        "ft_xfer_200k_latest": 25642825,
+        "gt_repay_200k": 18,
+        "gt_repay_200k_latest": 25638103
+      },
+      {
+        "factory": "B",
+        "market": "0xf61d02ae5d19fa11fc825dc565cfaf264720f6c4",
+        "name": "PT-srUSDat/USDC",
+        "ft": "0x661ac78bab47907a7c76b7cf2eb76fcff124a381",
+        "gt": "0xd58dd7cd72aea98fdaafbc4a965f4fcc49c68859",
+        "ft_xfer_30k": 0,
+        "ft_xfer_30k_latest": null,
+        "gt_repay_30k": 0,
+        "gt_repay_30k_latest": null,
+        "ft_xfer_200k": 0,
+        "ft_xfer_200k_latest": null,
+        "gt_repay_200k": 0,
+        "gt_repay_200k_latest": null
+      },
+      {
+        "factory": "A",
+        "market": "0xaf7560124faae12d4378ec030b7644f16b370ccc",
+        "name": "PT-USDat/USDC",
+        "ft": "0x38f2dd8c723130922bab6d10ca7e7abc5b49946e",
+        "gt": "0x0f87f35016ddc42f4985b8aef34926515cc1dbec",
+        "ft_xfer_30k": 0,
+        "ft_xfer_30k_latest": null,
+        "gt_repay_30k": 0,
+        "gt_repay_30k_latest": null,
+        "ft_xfer_200k": 0,
+        "ft_xfer_200k_latest": null,
+        "gt_repay_200k": 0,
+        "gt_repay_200k_latest": null
+      },
+      {
+        "factory": "A",
+        "market": "0x776b9a6200c0f29b6c862e4d8e38a99ac3272110",
+        "name": "ynRWAx/USDC",
+        "ft": "0xec718685623b912ef8c308ea537e2bee61377892",
+        "gt": "0x124b5ad9f156605e0c943687ca4b5548c6c9449f",
+        "ft_xfer_30k": 10,
+        "ft_xfer_30k_latest": 25731871,
+        "gt_repay_30k": 1,
+        "gt_repay_30k_latest": 25731871,
+        "ft_xfer_200k": 69,
+        "ft_xfer_200k_latest": 25731871,
+        "gt_repay_200k": 9,
+        "gt_repay_200k_latest": 25731871
+      }
+    ],
+    "a_markets_after_b": 18,
+    "a_latest": 24975104,
+    "b_latest": 25594012,
+    "va_latest": 24926774,
+    "vb_latest": 25521904
+  },
+  "source_map_cores": [
+    {
+      "name": "FactoryA",
+      "address": "0xC53aB74EeB5E818147eb6d06134d81D3AC810987",
+      "code_len": 3049,
+      "keccak": null,
+      "runtime_keccak": "0x477009430138585415775cca4c51c51bc5301e2225e7c430013c351a80e83a58",
+      "stripped_keccak": "0x392409a92cc4cc7cdac631765706cc40a57685aa482740a00456ac123b207a99"
+    },
+    {
+      "name": "FactoryB",
+      "address": "0xc1E9640F04B802Bbf0B02a4e9Fe394039AbE8B59",
+      "code_len": 4514,
+      "keccak": null,
+      "runtime_keccak": "0x9cd7e18faa65c837e7d1871687288ced8178d0160953afd8ad813d716ae4a081",
+      "stripped_keccak": "0xec5ff1d8e6113724de6c3304ce5cd805d53b85d27f414f151daf627d3b29ba07"
+    },
+    {
+      "name": "MarketImplA",
+      "address": "0x0a63f881db0C009272B980Fab80EAf666B6486bc",
+      "code_len": 15111,
+      "keccak": null,
+      "runtime_keccak": "0xbf91ed3663bb4acd69a0aee395d922ab0623efb7d4052bd533f21733ecfc02f6",
+      "stripped_keccak": "0x5cc0a80d2f9f9995c5301a693ef997e1d957947c8b5954edb27dc933c95d36a3"
+    },
+    {
+      "name": "MarketImplB",
+      "address": "0x37dD629c59ceE0e20d9d21ff582AD96E1A7A1625",
+      "code_len": 15084,
+      "keccak": null,
+      "runtime_keccak": "0x9c8980196686b725391cd44c2dff7e86fff6726e2f5f86dcc19540ece2317936",
+      "stripped_keccak": "0x317e5afbd9c91d6d1aed36b3095a320f173e8a5591183ee6ef8aa47f0f6dfaef"
+    },
+    {
+      "name": "VaultFactoryA",
+      "address": "0x5b8B26a6734B5eABDBe6C5A19580Ab2D0424f027",
+      "code_len": 1728,
+      "keccak": null,
+      "runtime_keccak": "0x13dea4761915b7aedf6adc525edd01cace46f1675f4a045d67b38196ab23309a",
+      "stripped_keccak": "0x4a9419186eff8e624be882a9feb40b2221247676e2342de1ecb5865b05ff2177"
+    },
+    {
+      "name": "VaultFactoryB",
+      "address": "0x5Ad6a60C71AE49e0e6DDb1a4CdC9a1B2a3D5F7d0",
+      "code_len": 3475,
+      "keccak": null,
+      "runtime_keccak": "0x9da25cc1e7cead88c9bb7248d07eae2d4f6b2c47774517c8971b90fb8cd05ec4",
+      "stripped_keccak": "0xbf436b3267aaf0deb6724254a9898b94da06631504c685e84db8e21f0b4d21d0"
+    },
+    {
+      "name": "VaultImplA",
+      "address": "0x9f1882FfBb007DD275C931ac302CfA97A4cEaa1D",
+      "code_len": 20887,
+      "keccak": null,
+      "runtime_keccak": "0xc29d3b170abda7aae8c6138f2d5e261475409e09fc77a372020024f6c573bc30",
+      "stripped_keccak": "0x6821f644b2f6f0152f131dd80a493ca36435e2e22600337c17984e9cc7939477"
+    },
+    {
+      "name": "VaultImplB",
+      "address": "0x4E2fE5F58df64368636DB6d9A9e728063585c78D",
+      "code_len": 21527,
+      "keccak": null,
+      "runtime_keccak": "0x29157d681378a03fd0084b85b9a06ac7414e4d92f991f7e90ca5d6c6862c6917",
+      "stripped_keccak": "0xb6303f93da02881f185ce97622085d5a327935cf6e765341fd9c9b6fcd4cae70"
+    },
+    {
+      "name": "RouterV2",
+      "address": "0x324596C1682a5675008f6e58F9C4E0A894b079c7",
+      "code_len": 130,
+      "keccak": null,
+      "runtime_keccak": "0x06e7e6c4a930ef184601fe82c7bcf49b25bd8e2572baf2c689208fe7b7e57af3",
+      "stripped_keccak": "0x3c04593ddc0d8247a804e8f554bee9d2e505540d3b0d4a567d4ff589c25498a6",
+      "eip1967_impl": "0xc98a609d29f0c0e4a66f6e6f1af422c1138d378c"
+    },
+    {
+      "name": "WhitelistManager",
+      "address": "0xB84f2a39b271D92586c61232a73ee1F7adFBf317",
+      "code_len": 130,
+      "keccak": null,
+      "runtime_keccak": "0x7a136beb48b88cd604decf383ae8b37c7623f7795d87be645fb547e565e059ae",
+      "stripped_keccak": "0x3c04593ddc0d8247a804e8f554bee9d2e505540d3b0d4a567d4ff589c25498a6",
+      "eip1967_impl": "0xaab05b7786af6e23a08a69f98a48c57fce54e6c3"
+    },
+    {
+      "name": "OracleAggB",
+      "address": "0x16110F65047a46D39FFEB3dadd61ed33ec9FaBC2",
+      "code_len": 3778,
+      "keccak": null,
+      "runtime_keccak": "0x9f3b3ec11f9e23c1eed97cd7e30c60dcf587435463713e1fd472b0fcde5f3f7f",
+      "stripped_keccak": "0xc546268680d4536938c241d6de79fb733b41dd72033389fc99b75a8083ccfe41"
+    },
+    {
+      "name": "TopMarketB_4a64",
+      "address": "0x4a640c87d048dbcdb1f27e1a5882fb7947446e7d",
+      "code_len": 45,
+      "keccak": null,
+      "runtime_keccak": "0xfc207c4ffac7535b667ec6f238482211e597f0972376061dbad6222d256afe11",
+      "stripped_keccak": "0xfc207c4ffac7535b667ec6f238482211e597f0972376061dbad6222d256afe11",
+      "note": "likely EIP-1167 clone of market impl; compare impl not clone"
+    },
+    {
+      "name": "TopMarketA_af75",
+      "address": "0xaf7560124faae12d4378ec030b7644f16b370ccc",
+      "code_len": 45,
+      "keccak": null,
+      "runtime_keccak": "0x30965a7ca32e7fe756fccbf70dd756febcc580f972da159fdd1b006a67f7565c",
+      "stripped_keccak": "0x30965a7ca32e7fe756fccbf70dd756febcc580f972da159fdd1b006a67f7565c",
+      "note": "likely EIP-1167 clone of market impl; compare impl not clone"
+    },
+    {
+      "name": "TMX_USDC",
+      "address": "0x984408C88a9B042BF3e2ddf921Cd1fAFB4b735D1",
+      "code_len": 45,
+      "keccak": null,
+      "runtime_keccak": "0xabeea6dd3dd8c4ef5d5622a82b4b6d87950921200c2aa2f9ec5bdde0119b765e",
+      "stripped_keccak": "0xabeea6dd3dd8c4ef5d5622a82b4b6d87950921200c2aa2f9ec5bdde0119b765e"
+    },
+    {
+      "name": "TMX_WETH",
+      "address": "0xDEB8a9C0546A01b7e5CeE8e44Fd0C8D8B96a1f6e",
+      "code_len": 45,
+      "keccak": null,
+      "runtime_keccak": "0xabeea6dd3dd8c4ef5d5622a82b4b6d87950921200c2aa2f9ec5bdde0119b765e",
+      "stripped_keccak": "0xabeea6dd3dd8c4ef5d5622a82b4b6d87950921200c2aa2f9ec5bdde0119b765e"
+    }
+  ],
+  "local_artifacts": {
+    "TermMaxMarketV2": {
+      "path": "termmax-contract-v2/out/TermMaxMarketV2.sol/TermMaxMarketV2.json",
+      "len": 15096,
+      "keccak": "0x883d892cbed5cc81e1c87aac4e69a9beb68a082c1d450da1a020adb7b1e8b80b",
+      "stripped_keccak": "0x93743c25312586cc387f07a4e6fbb24daab89cf0b988d7330b42f74929341c34"
+    },
+    "TermMaxFactoryV2": {
+      "path": "termmax-contract-v2/out/TermMaxFactoryV2.sol/TermMaxFactoryV2.json",
+      "len": 4514,
+      "keccak": "0x619f38f9daa0ea2ac8bb8f3ca47ca9a2e382de867395b48d9a7f7a499e9f97bd",
+      "stripped_keccak": "0xd2120fac5db930f4f5f07c693e4d70f5d16ce41b65513028a02958187d2b2fc5"
+    },
+    "TermMaxVaultV2": {
+      "path": "termmax-contract-v2/out/TermMaxVaultV2.sol/TermMaxVaultV2.json",
+      "len": 21552,
+      "keccak": "0xaaf8cfa2332e34cc2dcff4f3a1c70f07c30ada2523ce7a2be2d6369c86f03b32",
+      "stripped_keccak": "0xb10bfe2996953b7fc9c911234b7a2a791efc8465d2a33986d4c5e2f45c370f01"
+    },
+    "TermMaxVaultFactoryV2": {
+      "path": "termmax-contract-v2/out/TermMaxVaultFactoryV2.sol/TermMaxVaultFactoryV2.json",
+      "len": 3475,
+      "keccak": "0xe5ae8bbf9320affde760718496bb135652e819a6665e657e56b27214ae5d1647",
+      "stripped_keccak": "0x3529391d25a35a5c3f1f9564b2743db4a57f3e4ed9d20f3b2d554b830904265d"
+    }
+  },
+  "shared_infra": {
+    "routerV2_proxy": "0x324596C1682a5675008f6e58F9C4E0A894b079c7",
+    "routerV2_impl": "0xc98a609d29f0c0e4a66f6e6f1af422c1138d378c",
+    "routerV1": "0xC47591F5c023e44931c78D5A993834875b79FB11",
+    "whitelistManager_proxy": "0xB84f2a39b271D92586c61232a73ee1F7adFBf317",
+    "oracleAggregator_B_json": "0x16110F65047a46D39FFEB3dadd61ed33ec9FaBC2",
+    "oracleAggregator_A_docs": "0xEDB5DFB6393551fAF499CF55494b1F6e44C2c612",
+    "priceFeedFactoryV2": "0xFD9B5ee419C56f5ED3E86ba70953342906a7dE2B",
+    "accessManager": "0xDA4aAF85Bb924B53DCc2DFFa9e1A9C2Ef97aCFDF",
+    "market_treasury_observed": "0x719e77027952929ed3060dbffc5d43ec50c1cf79"
+  },
+  "recommended_audit_target_set": {
+    "factories": [
+      "0xC53aB74EeB5E818147eb6d06134d81D3AC810987",
+      "0xc1E9640F04B802Bbf0B02a4e9Fe394039AbE8B59"
+    ],
+    "vault_factories": [
+      "0x5b8B26a6734B5eABDBe6C5A19580Ab2D0424f027",
+      "0x5Ad6a60C71AE49e0e6DDb1a4CdC9a1B2a3D5F7d0"
+    ],
+    "market_implementations": [
+      "0x0a63f881db0C009272B980Fab80EAf666B6486bc",
+      "0x37dD629c59ceE0e20d9d21ff582AD96E1A7A1625"
+    ],
+    "vault_implementations": [
+      "0x9f1882FfBb007DD275C931ac302CfA97A4cEaa1D",
+      "0x4E2fE5F58df64368636DB6d9A9e728063585c78D"
+    ],
+    "priority_markets": [
+      "0x4a640c87d048dbcdb1f27e1a5882fb7947446e7d",
+      "0x163c7607d9838793af8db2c6940cf275d503b379",
+      "0xaf7560124faae12d4378ec030b7644f16b370ccc",
+      "0x776b9a6200c0f29b6c862e4d8e38a99ac3272110",
+      "0xf61d02ae5d19fa11fc825dc565cfaf264720f6c4",
+      "0x1f5feef78d7186a718f779a4282cad33d43825e5"
+    ],
+    "priority_vaults": [
+      "0x7a84fcb839beb377861001c6339a986b9e6d6d68",
+      "0xdeb8a9c0546a01b7e5cee8e44fd0c8d8b96a1f6e",
+      "0x95fb87609f80c47e3102b976455023d2b9be9b8f",
+      "0xf488ccdf04079cc03183cdb6a147d12cf97f9317",
+      "0x17337c22cf8b7c1b6fc86f0ef7fcf05a7fa93f48"
+    ],
+    "router_impl": "0xc98a609d29f0c0e4a66f6e6f1af422c1138d378c",
+    "source_basis": {
+      "primary": "on-chain verified explorer source for Factories A/B + clone-linked implementations",
+      "secondary": "repo HEAD e314f3f8 for architectural review (NOT bytecode-equal to live)",
+      "deployment_record_B": "eth-mainnet-core-v2.json commit 82afc5cf (MISSING from public git)",
+      "confidence": "MEDIUM-HIGH for economic targeting; MEDIUM for exact source pin"
+    }
+  }
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "tx": "0xf79707c014da3879377cd77b7f0ce3b0b0b50b670c35c3db53908311aeeeff15",
+    "block": 25731871,
+    "from": "0x9605a73ec78d6b3564decd7d09878d739ed32312",
+    "selector": "0x4a8f69be",
+    "method": "borrowTokenFromCollateral(address,address,uint256,uint128,(uint256,address,bool,(address,address,address,bytes)[]))",
+    "transfers": [],
+    "router_balances": {
+      "USDC": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "USDT": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "WETH": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      }
+    },
+    "net_in": 0,
+    "net_out": 0
+  },
+  {
+    "tx": "0x10e9664634c764278f0f8c7af2caef411e6567c648836c39cc5120d1db2f2d5a",
+    "block": 25669046,
+    "from": "0xdb78f9686fa4c915a0ad36c25c748125a54c68d2",
+    "selector": "0xe818cc6d",
+    "method": "swapAndRepay(address,uint256,uint128,bool,(uint256,address,bool,(address,address,address,bytes)[])[])",
+    "transfers": [],
+    "router_balances": {
+      "USDC": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "USDT": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "WETH": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      }
+    },
+    "net_in": 0,
+    "net_out": 0
+  },
+  {
+    "tx": "0x003edfb0b8b83dd1dcc078399f518a110d7ca28c4ab470e5041f2d88e2822a9e",
+    "block": 25644163,
+    "from": "0xb70d15a43937d4433ddf058c69d1402d35578556",
+    "selector": "0xa3b2baf6",
+    "method": "swapTokens((uint256,address,bool,(address,address,address,bytes)[])[])",
+    "transfers": [],
+    "router_balances": {
+      "USDC": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "USDT": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "WETH": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      }
+    },
+    "net_in": 0,
+    "net_out": 0
+  },
+  {
+    "tx": "0xd1fc6a715a58ad01c483c6e9e8af94d558bbbafe24aab88fcbc21f6072309490",
+    "block": 25642356,
+    "from": "0xb70d15a43937d4433ddf058c69d1402d35578556",
+    "selector": "0xa3b2baf6",
+    "method": "swapTokens((uint256,address,bool,(address,address,address,bytes)[])[])",
+    "transfers": [],
+    "router_balances": {
+      "USDC": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "USDT": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "WETH": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      }
+    },
+    "net_in": 0,
+    "net_out": 0
+  },
+  {
+    "tx": "0xc72f271bff59b5266b3786d477026375522bcf07fe50fc9bbd00cadeccbcfe05",
+    "block": 25639065,
+    "from": "0xdb78f9686fa4c915a0ad36c25c748125a54c68d2",
+    "selector": "0x4a8f69be",
+    "method": "borrowTokenFromCollateral(address,address,uint256,uint128,(uint256,address,bool,(address,address,address,bytes)[]))",
+    "transfers": [],
+    "router_balances": {
+      "USDC": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "USDT": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "WETH": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      }
+    },
+    "net_in": 0,
+    "net_out": 0
+  },
+  {
+    "tx": "0x79ebea43440b260b9fac9888ec43f8e6ffd97b209c06bd9922c95cfb6ee62945",
+    "block": 25637856,
+    "from": "0x2a58a3d405c527491daae4c62561b949e7f87efe",
+    "selector": "0xa3b2baf6",
+    "method": "swapTokens((uint256,address,bool,(address,address,address,bytes)[])[])",
+    "transfers": [],
+    "router_balances": {
+      "USDC": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "USDT": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "WETH": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      }
+    },
+    "net_in": 0,
+    "net_out": 0
+  },
+  {
+    "tx": "0xbb822e0d1cde3e15b824a9bf7dd8d57593a122f26755352679e74a6da24d1d88",
+    "block": 25615588,
+    "from": "0x9cf3716879abfe41c36994edcdc9252974974690",
+    "selector": "0x6a209b4e",
+    "method": "flashRepayFromColl(address,address,uint256,bool,uint256,bytes)",
+    "transfers": [],
+    "router_balances": {
+      "USDC": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "USDT": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "WETH": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      }
+    },
+    "net_in": 0,
+    "net_out": 0
+  },
+  {
+    "tx": "0x8a503821a6f7a28f678eb2952aad61f00807454169f52b69a1f41add15042f4f",
+    "block": 25581546,
+    "from": "0x88ca6dfc799cf16504aac40a23c5455c24f3b69e",
+    "selector": "0xe818cc6d",
+    "method": "swapAndRepay(address,uint256,uint128,bool,(uint256,address,bool,(address,address,address,bytes)[])[])",
+    "transfers": [],
+    "router_balances": {
+      "USDC": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "USDT": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      },
+      "WETH": {
+        "before": 0,
+        "after": 0,
+        "before_h": 0.0,
+        "after_h": 0.0
+      }
+    },
+    "net_in": 0,
+    "net_out": 0
+  }
+]

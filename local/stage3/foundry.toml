@@ -1,0 +1,12 @@
+[profile.default]
+src = "src"
+test = "test"
+libs = ["../../termmax-contract-v2/dependencies"]
+solc_version = "0.8.27"
+optimizer = true
+optimizer_runs = 200
+ffi = false
+
+remappings = [
+  "forge-std/=../../termmax-contract-v2/dependencies/forge-std-1.9.6/src/"
+]

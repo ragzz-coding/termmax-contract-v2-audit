@@ -1,0 +1,67 @@
+{
+  "router_v2_proxy": "0x324596C1682a5675008f6e58F9C4E0A894b079c7",
+  "router_v2_impl": "0xc98a609d29f0c0e4a66f6e6f1af422c1138d378c",
+  "whitelist_manager": "0xB84f2a39b271D92586c61232a73ee1F7adFBf317",
+  "adapters": [
+    {
+      "name": "termMaxSwapAdapter",
+      "address": "0xd8a90e69aFa072B9ff33BbFdFf56767BE2028Dc9",
+      "source": "all-adapters",
+      "whitelisted_adapter": "true"
+    },
+    {
+      "name": "erc4626VaultAdapterV2",
+      "address": "0xf03f14d1c1672D9740E0B23c8Fe88dc25Ae4d463",
+      "source": "all-adapters",
+      "whitelisted_adapter": "true"
+    },
+    {
+      "name": "lifiSwapAdapter",
+      "address": "0x4eBA5ebC7E96922229FfA5cC8d959357497666d2",
+      "source": "all-adapters",
+      "whitelisted_adapter": "true"
+    },
+    {
+      "name": "odosV2AdapterV2",
+      "address": "0x7a9d038285aBf4B35906508821E5C3bB41493cf5",
+      "source": "all-adapters",
+      "whitelisted_adapter": "true"
+    },
+    {
+      "name": "okxSwapAdapter",
+      "address": "0x8fE56ef6fD4f64dd2A0eB21FB634391890455f63",
+      "source": "all-adapters",
+      "whitelisted_adapter": "true"
+    },
+    {
+      "name": "ondoSwapAdapter",
+      "address": "0xfaa4cBa1aaa206FfB774A252224fFd54f7f2F082",
+      "source": "all-adapters",
+      "whitelisted_adapter": "true"
+    },
+    {
+      "name": "oneInchSwapAdapter",
+      "address": "0x06035214e843C0f115eE02a74a38B95bF978a3B8",
+      "source": "all-adapters",
+      "whitelisted_adapter": "true"
+    },
+    {
+      "name": "pancakeSmartAdapter",
+      "address": "0x043516D022bF814ccfAF6e9eB2eAc6E97341D14b",
+      "source": "all-adapters",
+      "whitelisted_adapter": "true"
+    },
+    {
+      "name": "pendleSwapV3AdapterV2",
+      "address": "0xfaF7D0EE1300631f465fF8cA6ea332F9c5a27bbe",
+      "source": "all-adapters",
+      "whitelisted_adapter": "true"
+    },
+    {
+      "name": "terminalVaultAdapter",
+      "address": "0xCe02a0331b4a5483f01C9bB45ca206cC2FEd5B67",
+      "source": "core-v2",
+      "whitelisted_adapter": "true"
+    }
+  ]
+}
