@@ -1,0 +1,13 @@
+{
+  "observed_at": "2026-08-12",
+  "VaultImplA": "0x9f1882FfBb007DD275C931ac302CfA97A4cEaa1D",
+  "VaultImplA_ORDER_MANAGER": "0xAEc65F8F45b93e2De4Cde40CBEF9CAC8E3345b41",
+  "VaultImplA_getVersion": "2.0.0",
+  "VaultImplA_whitelistManager_call": "reverts",
+  "VaultImplB": "0x4E2fE5F58df64368636DB6d9A9e728063585c78D",
+  "VaultImplB_ORDER_MANAGER": "0xf2F2898D4550E24b70cA14398910B6F98E57Ad24",
+  "VaultImplB_getVersion": "2.0.1",
+  "TMKR_RLUSD": "0x7a84fcb839beb377861001c6339a986b9e6d6d68",
+  "TermMax_USDC_Vault_V2": "0xf488ccdf04079cc03183cdb6a147d12cf97f9317",
+  "source_caveat": "Architecture analysis uses HEAD e314f3f8 as B-family reference only; A vaults lack whitelistManager() matching pre-whitelist vault shape"
+}
