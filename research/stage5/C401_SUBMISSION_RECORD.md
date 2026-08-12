@@ -28,7 +28,7 @@
 ## Evidence commit
 - **Repository:** `ragzz-coding/termmax-contract-v2-audit`
 - **Branch:** `cursor/termmax-v2-research-setup-c17d`
-- **Evidence-lock commit:** `da55244` (stage5b c401: add evidence lock and Immunefi report draft)
+- **Evidence-lock commit:** `75e8e0b` (stage5c c401: finalize submission package and consistency check)
 - **Prior validation commit:** `fca4797` (stage5 c401: validate router adapter delegatecall authority mismatch)
 
 ---
