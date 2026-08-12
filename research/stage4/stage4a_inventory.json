@@ -1,0 +1,78 @@
+{
+  "stage": "4A",
+  "scope": "money_flow_asset_authority_mapping_only",
+  "vulnerability_claims": false,
+  "contracts": {
+    "market": "contracts/v2/TermMaxMarketV2.sol",
+    "order": "contracts/v2/TermMaxOrderV2.sol",
+    "vault": "contracts/v2/vault/TermMaxVaultV2.sol",
+    "order_manager": "contracts/v2/vault/OrderManagerV2.sol",
+    "gt": "contracts/v2/tokens/AbstractGearingTokenV2.sol",
+    "router": "contracts/v2/router/TermMaxRouterV2.sol"
+  },
+  "paths": {
+    "deposit_entry": [
+      "MarketV2.mint",
+      "MarketV2.issueFt",
+      "MarketV2.leverageByXt",
+      "VaultV2.deposit/_deposit",
+      "RouterV2.borrowTokenFromCollateral",
+      "RouterV2.borrowTokenFromCollateralAndXt",
+      "OrderV2.addLiquidity"
+    ],
+    "withdrawal_redemption_exit": [
+      "MarketV2.burn",
+      "MarketV2.redeem",
+      "VaultV2._withdraw",
+      "VaultV2.withdrawFts",
+      "VaultV2.dealBadDebt",
+      "OrderV2.withdrawAssets",
+      "OrderV2.redeemAll",
+      "OrderV2.withdrawAllAssetsBeforeMaturity",
+      "GT.repay",
+      "GT.flashRepay",
+      "GT.repayAndRemoveCollateral",
+      "GT.liquidate",
+      "RouterV2.flashRepayFromColl",
+      "RouterV2.flashRepayToGetCollateral",
+      "RouterV2.swapAndRepay"
+    ],
+    "debt_creation": [
+      "MarketV2.issueFt",
+      "MarketV2.issueFtByExistedGt",
+      "MarketV2.leverageByXt"
+    ],
+    "debt_reduction": [
+      "GT.repay",
+      "GT.flashRepay",
+      "GT.repayAndRemoveCollateral",
+      "GT.liquidate"
+    ],
+    "share_mint_burn": {
+      "vault_shares_mint": ["VaultV2._deposit"],
+      "vault_shares_burn": ["VaultV2._withdraw", "VaultV2.withdrawFts", "VaultV2.dealBadDebt"],
+      "ft_xt_mint": ["MarketV2.mint", "MarketV2.issueFt", "MarketV2.issueFtByExistedGt"],
+      "ft_xt_burn": ["MarketV2.burn", "MarketV2._redeem"]
+    },
+    "settlement": [
+      "MarketV2.redeem",
+      "OrderV2.redeemAll",
+      "OrderV2.withdrawAllAssetsBeforeMaturity",
+      "OrderManagerV2._accruedInterest",
+      "VaultV2.totalAssets"
+    ],
+    "callbacks": [
+      "MarketV2._leverageByXt -> IFlashLoanReceiver.executeOperation",
+      "OrderV2.swap* -> swapTrigger.afterSwap",
+      "GT._flashRepay -> IFlashRepayer.executeOperation",
+      "RouterV2.executeOperation (market callback)",
+      "RouterV2.executeOperation (gt callback)",
+      "RouterV2.onERC721Received"
+    ],
+    "delegatecalls": [
+      "VaultV2._delegateCall -> ORDER_MANAGER_SINGLETON.delegatecall",
+      "RouterV2._executeSwapUnits -> adapter.delegatecall"
+    ]
+  },
+  "next_stage_dependency": "stage4b_authority_graph"
+}
