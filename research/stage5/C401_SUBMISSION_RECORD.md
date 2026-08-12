@@ -28,7 +28,7 @@
 ## Evidence commit
 - **Repository:** `ragzz-coding/termmax-contract-v2-audit`
 - **Branch:** `cursor/termmax-v2-research-setup-c17d`
-- **Evidence-lock commit:** `75e8e0b` (stage5c c401: finalize submission package and consistency check)
+- **Evidence-lock commit:** `2a214a2` (stage5c c401: finalize submission package)
 - **Prior validation commit:** `fca4797` (stage5 c401: validate router adapter delegatecall authority mismatch)
 
 ---
