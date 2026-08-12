@@ -19,8 +19,10 @@
 | Submission ID | _PENDING — fill after Immunefi confirmation_ |
 | Submitted at (UTC) | _PENDING_ |
 | Submitter | _your Immunefi account_ |
-| Severity selected | High (conservative) |
-| Impact selected | Direct theft of user funds (if router-held balances qualify) |
+| Severity selected | Critical — Direct theft of user funds |
+| Impact selected | Direct theft of user funds (router-held tokens) |
+| Funds directly affected at submission | **$0 verified** (block ~25,738,288) |
+| Payout expectation | 10% of funds at risk per program rules; $0 current balance; Critical minimum $10k if accepted |
 | Asset / scope selection | Primacy of Impact placeholder per program rules |
 
 ---
@@ -56,7 +58,9 @@ Use `research/stage5/C401_REPORT_DRAFT.md` as the Immunefi report body. Canonica
 2. `research/stage5/C401_EVIDENCE_LOCK.md` — evidence chain
 3. `research/stage5/C401_VERDICT.md` — verdict: `PROVEN VULNERABLE`
 4. `research/stage5/C401_REPRODUCTION.md` — reproduction steps
-5. `local/stage5/test/C401_RouterAdapter.t.sol` — PoC source
+5. `research/stage5/C401_EVIDENCE_HARDENING.md` — production balance / payout analysis
+6. `research/stage5/_c401_mainnet_balances.json` — on-chain balance snapshot
+7. `local/stage5/test/C401_RouterAdapter.t.sol` — PoC source
 6. GitHub PR (private research repo): https://github.com/ragzz-coding/termmax-contract-v2-audit/pull/1
 
 ---

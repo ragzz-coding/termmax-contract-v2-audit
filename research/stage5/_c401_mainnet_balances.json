@@ -1,0 +1,74 @@
+{
+  "queried_at_utc": "2026-08-12T10:22:19.766300+00:00",
+  "router": "0x324596C1682a5675008f6e58F9C4E0A894b079c7",
+  "okx_adapter": "0x8fE56ef6fD4f64dd2A0eB21FB634391890455f63",
+  "whitelist_manager": "0xB84f2a39b271D92586c61232a73ee1F7adFBf317",
+  "rpc_used": "https://rpc.mevblocker.io",
+  "block_number": 25738288,
+  "balances": {
+    "ETH": {
+      "address": "native",
+      "raw": "0",
+      "decimals": 18,
+      "human": 0.0
+    },
+    "USDC": {
+      "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "raw": "0",
+      "decimals": 6,
+      "human": 0.0
+    },
+    "USDT": {
+      "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+      "raw": "0",
+      "decimals": 6,
+      "human": 0.0
+    },
+    "WETH": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "raw": "0",
+      "decimals": 18,
+      "human": 0.0
+    },
+    "DAI": {
+      "address": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+      "raw": "0",
+      "decimals": 18,
+      "human": 0.0
+    },
+    "WBTC": {
+      "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+      "raw": "0",
+      "decimals": 8,
+      "human": 0.0
+    },
+    "RLUSD": {
+      "address": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "raw": "0",
+      "decimals": 18,
+      "human": 0.0
+    },
+    "XAUt": {
+      "address": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "raw": "0",
+      "decimals": 6,
+      "human": 0.0
+    },
+    "USD0": {
+      "address": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "raw": "0",
+      "decimals": 18,
+      "human": 0.0
+    }
+  },
+  "deployment_checks": {
+    "router_proxy_code_len": 130,
+    "router_implementation": "0x0000000000000000000000000000000000000000",
+    "okx_adapter_code_len": 7075,
+    "okx_whitelisted_module_1": "false",
+    "okx_whitelisted_module_0": "true",
+    "router_version": "2.0.1"
+  },
+  "nonzero_balances": [],
+  "usd_total_est_known_tokens": 0
+}

@@ -2,7 +2,9 @@
 
 **Title:** Router V2 delegatecall boundary bypass via production-whitelisted OkxSwapAdapter user-controlled approval/call targets
 
-**Severity:** High
+**Severity:** Critical (Direct theft of user funds)
+
+**Payout note:** Verified router balances at submission were $0. Classification and payout are separate per Immunefi rules.
 
 ---
 
@@ -73,6 +75,18 @@ forge test --match-test test_C401 -vv
 ```
 
 **Important:** The 500,000 USDC was test-seeded onto the Router in the fork to demonstrate the primitive. This establishes exploitability, not a measured historical production loss.
+
+---
+
+## Production Balances at Submission
+
+Queried 2026-08-12 at block ~25,738,288. Router V2 held **$0** across all priority tokens checked (USDC, USDT, WETH, DAI, WBTC, RLUSD, market debt/collateral tokens, vault assets).
+
+**Funds directly affected at submission:** $0 verified on-chain.  
+**Repeatability:** Yes — each call with `useBalanceOnchain=true` can drain the router's full `tokenIn` balance.  
+**Victim transaction at exploit time:** Not required for at-rest router balances; router must already hold tokens.
+
+Evidence: `research/stage5/C401_EVIDENCE_HARDENING.md`
 
 ---
 

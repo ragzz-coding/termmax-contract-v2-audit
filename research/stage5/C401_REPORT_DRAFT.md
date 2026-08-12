@@ -2,8 +2,9 @@
 Router V2 delegatecall boundary bypass via production-whitelisted OkxSwapAdapter user-controlled approval/call targets
 
 # Severity
-**High (conservative, demonstrated)**  
-Potential escalation to Critical depends on confirmation that router-held balances represent user/protocol funds in production usage at exploit time.
+**Critical (impact classification)** — Direct theft of user funds via unauthorized router-context token transfer.
+
+**Payout note (separate from severity):** Verified Router V2 on-chain balances at submission were **$0** across priority tokens (block ~25,738,288). PoC uses fork-seeded funds to prove exploitability, not measured production loss. Per program rules, Critical payout is 10% of funds directly affected at submission (cap $50,000; minimum $10,000 if Critical accepted).
 
 # Affected contract(s)
 - `TermMaxRouterV2` (`_executeSwapUnits` delegatecall path)
@@ -78,7 +79,13 @@ Observe attacker USDC increase and router USDC decrease by same amount.
 - `research/stage5/_c401_live_adapter_map.json`
 - `local/stage5/test/C401_RouterAdapter.t.sol`
 
-# Scope assumptions
+# Production balances at submission (2026-08-12)
+Verified Ethereum mainnet Router V2 balances for priority audit tokens (USDC, USDT, WETH, DAI, WBTC, RLUSD, XAUt, USD0, and all Stage-1C market/vault assets): **all zero** at block ~25,738,288.
+
+**Maximum directly affected balance at submission:** **$0** (verified).  
+**Repeatability:** attacker may re-invoke the same path whenever router-held balances exist.
+
+See `research/stage5/C401_EVIDENCE_HARDENING.md` and `research/stage5/_c401_mainnet_balances.json`.
 - FACT: adapter is production-whitelisted and reachable by unprivileged caller.
 - FACT: local-fork PoC demonstrates unauthorized transfer of router-held USDC.
 - ASSUMPTION: real production router-held balances of user/protocol economic value are present during exploit window.
