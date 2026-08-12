@@ -1,0 +1,1903 @@
+{
+  "rpc": "https://rpc.mevblocker.io",
+  "A": [
+    {
+      "market": "0xea9764ba1977e830758500f047404241c78a4d26",
+      "collateral": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23489408,
+      "tx": "0x96ea1203e0dbc20afb4f2076f1b9a35cbae2ba4dee960fa35a5f11fabc573e9c",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xa2814dde907153b23ba147e38d3c3f1e5034593f",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23489409,
+      "tx": "0xbab798f9fcaad779421f49a17d86ecaf6d33ec8f9a89f83bf0341056d57caa89",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xebf9095c04c59b2cb2f973bfff4361d8d60b0924",
+      "collateral": "0xad55aebc9b8c03fc43cd9f62260391c13c23e7c0",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504409,
+      "tx": "0x553c7f4c7ce1780758c27df7383ee318c9d1113a1332c0db9f03508247e52805",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xae3e34649726ed05fdb055f586c2a48e8933ae9f",
+      "collateral": "0x12b004719fb632f1e7c010c6f5d6009fb4258442",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504410,
+      "tx": "0x4dd4c38cd31e0c316b624135b4a2b423140955d609bd2e86b7291ce67e9ebf82",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xe1a30e14625d617518cbbb15b47bdf94254cf6d0",
+      "collateral": "0x12b004719fb632f1e7c010c6f5d6009fb4258442",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504411,
+      "tx": "0xe38685aaa278f5a6174703cbc25ebeb0f4c38248946c0c14d64ea06a2f6362c1",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xd5538e1ec675d20dacaf4b6b3805e7c58ec93d8c",
+      "collateral": "0x2a8c22e3b10036f3aef5875d04f8441d4188b656",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504412,
+      "tx": "0x5fdaa8d1644ed36fdeca1cce6b79c93ee275e7183eab4cc5ef5b43a36d150a1d",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x6d547665768957fb481a30700cbd7ec35dacac18",
+      "collateral": "0xbb51e2a15a9158ebe2b0ceb8678511e063ab7a55",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504413,
+      "tx": "0xe0cad9e216653628c5c2d14f03acaca538967c857f00056b2dbb0272f4dee068",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x63daf5b71ff2f9ddfae26c2cc2d66947c98a2c27",
+      "collateral": "0x030b69280892c888670edcdcd8b69fd8026a0bf3",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504416,
+      "tx": "0x7b0eb6ce54114ac940ed458c68c04f365a227994ef77904818e719d86d07890c",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xbbf9b0a1d940c526c2b090b6d261508f2c790421",
+      "collateral": "0x545a490f9ab534adf409a2e682bc4098f49952e3",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504417,
+      "tx": "0x85be62e45f477169cb8a672d33a870ce36b00e66d669082a5d9a4ee4f86c17bb",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xd3bad342fb73a01ce0d8af859b43e75e4bf9bad6",
+      "collateral": "0xb10da2f9147f9cf2b8826877cd0c95c18a0f42dc",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504420,
+      "tx": "0x648fcdf9a4b1f730aa77524b3d67bd4261cef4a4c21df7e86ac074d639964ee1",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x3952f8a3771f60b07037892a9121f9f08f245e20",
+      "collateral": "0xb44cdbef3145c1c1e772e8228e1154c80e70618e",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504422,
+      "tx": "0xd885560e0e9778fe1f19551feea39283b9bccac55341585af4116adee997637e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x0416cd5a5ab81ecba4860f0f49a17b16ffc5f8f5",
+      "collateral": "0x61da65f0534c6a4f4c9757f2979a923c08d6d2aa",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504423,
+      "tx": "0xe0711cbef99afd7c24ed7c10e01bd8b6c422d0c1719a01ba818a2ad7201eab38",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xfdef4f8a278462605e0647ca0ad4bddfb57e32d3",
+      "collateral": "0xf3f491e5608f8b8a6fd9e9d66a4a4036d7fd282c",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504424,
+      "tx": "0xcc6b40998bae7129fd19a99741bb32af2a9373607505a88c03a326218c3ee68a",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x73704413a1be86efa531c751a6b7c6a04de1522f",
+      "collateral": "0x3a70f0c696dcb3a4ab3833cd9726397dd61ac85e",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504426,
+      "tx": "0xff799ea2ff95833679e138d70d1a4bdf757988583083d009015f56e94d2d6a91",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x059ae69950a7401943f64ecb4242ac0e88592841",
+      "collateral": "0x9aef3bf940a22a58d8c55e287e2edfdb0130cf2b",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504427,
+      "tx": "0xd0b125b34a9bc476977f6aa7eb4117d2c0c7ea1ce998365ac032c57230a6c91b",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x15147b737bee000126632652a85d7a733b7505bc",
+      "collateral": "0xc3c7e5e277d31cd24a3ac4cc9af3b6770f30ea33",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504428,
+      "tx": "0x0e974763c8907129c0371aaee633a259db981ac180daf24aa64ad3a44ee1c231",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x22b4125cb0f2a87501b8897c23c3ecbe79bf6bc2",
+      "collateral": "0x1135b22d6e8fd0809392478eedcd8c107db6af9d",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23504429,
+      "tx": "0x7bd1c45ce3a2fc07241ac1668cb4cd3b255507305427c7f62e4eae9d1f5219e3",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xf57f3c578c04fcaffabc99b4766ccc4da3728895",
+      "collateral": "0x5fd13359ba15a84b76f7f87568309040176167cd",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23516118,
+      "tx": "0xce4c867a139ec51a9c5758122732dbd93021b8793a24330d3cdff84fb8cb251f",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x65f0a39337f34f85c95a7ebbd3be01604dec32f5",
+      "collateral": "0x5fd13359ba15a84b76f7f87568309040176167cd",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23516119,
+      "tx": "0x536648a40941b7ae1ec9172a8ff412276c863cd09460740c5badbbea69206266",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xaf0361fad6d7404b518323eade70d796cb5b4131",
+      "collateral": "0x19ebd191f7a24ece672ba13a302212b5ef7f35cb",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517163,
+      "tx": "0x16dba1ec641f91237a30ac9c25a33f4fdc5ad109d93083bafbf2d704ebf7771e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x2a4a1c5e51d610d896a65bd58ea46125cfde066d",
+      "collateral": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+      "debt": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "block": 23517164,
+      "tx": "0x49367c7f4d1f27a0b65b5a85456039aac483e87b993ae0b065f2e840b3809db1",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x95d8867ccf8a64490dde3c4363147c53411691e8",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517374,
+      "tx": "0x47f234d9ed8a731c5d38b72c0aa2afa57be166fc83bee1b44f4ccdc07ecf2550",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xcbf4176b395a41cd4fa3a4b8584c96d01b819d13",
+      "collateral": "0xd3fd63209fa2d55b07a0f6db36c2f43900be3094",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517375,
+      "tx": "0x90915ed5ec3e99d2ce1276806bc83188d683a64eaa3c76dcef7853ceaef66888",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x1bf59d207a3feebb7a65a780ad24563908fb177c",
+      "collateral": "0xad7ee9712c279b619101706252db3b3d1e6756ab",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517396,
+      "tx": "0x6c976c6a916d81ab67ac2714fdc5549d118a00890317d55d3c4775914b49c5de",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xc93ba4a5a7f6959c0a9aa24fa80a7393787ebcf1",
+      "collateral": "0xa62b204099277762d1669d283732dcc1b3aa96ce",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517397,
+      "tx": "0x58f7eee074fcc08196b9557672248bc5703eb56e5b6772160255d0675a72ef55",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x5389d99d6f27a9be5930e9c97d4f7e958d086c70",
+      "collateral": "0xa62b204099277762d1669d283732dcc1b3aa96ce",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517398,
+      "tx": "0x37ccd6d1ad2e4e4b5f5523176906187ad34663638ea4da94fc70fdaaf12866af",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xc77622505ff4047076562695f275a508175e0130",
+      "collateral": "0x4956b52ae2ff65d74ca2d61207523288e4528f96",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517399,
+      "tx": "0xdead03977554dfff8eda7da8a391c26822ef52391e140955d7d4f29ce4cfeb3f",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x24b1ad574e4087bab86ce85af42cb4cb65d6ed82",
+      "collateral": "0x5c5b196abe0d54485975d1ec29617d42d9198326",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517400,
+      "tx": "0x2563a6da5c26dd193ee5a40ba5545ae1e229a0528ccf09ba3d837bf299474bcf",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xa15f4bb728b444fc74b6e9fa3ed5ac7a4f1cf919",
+      "collateral": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517401,
+      "tx": "0x785163256b2d6f42b6586e46e084b3b22b27f5164e55a4e622884d7508f0ed61",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x9bc1699deb08765da721f6691ef5933572dd5946",
+      "collateral": "0xa01227a26a7710bc75071286539e47adb6dea417",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517404,
+      "tx": "0x965c399ed2d2a88ae3d8c740153644ca0dd43725ad64310026d806e037ba6638",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x20a6ce844ded7cdfd34a5399276b1f71ba3e2fbd",
+      "collateral": "0xa01227a26a7710bc75071286539e47adb6dea417",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517406,
+      "tx": "0x7c476abf27f85717d2d0d32242ad7a1af4e841ebfe5172a240196259f383bdbf",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x4ae5c9059a4c5e306e01d6adba08213f9308ebb2",
+      "collateral": "0x80e1048ede66ec4c364b4f22c8768fc657ff6a42",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517407,
+      "tx": "0xc2c9ff324219dbb2617ca2d375468fb4519e3ac72f979b0648bb781ab20eb22f",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x9e0a93055f6e2e0b2c0d303759991c29eea17f82",
+      "collateral": "0xe72b141df173b999ae7c1adcbf60cc9833ce56a8",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23517463,
+      "tx": "0xdff108600a81b129e7d5019b5ff7db4282269143c574e94638fc3d09b6ef6207",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x09dcf04ea52122bbd0d47f9b4f71f97ffc3b3534",
+      "collateral": "0x5982837d2d138af78a42a92f8f2f6863bb25f129",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23517464,
+      "tx": "0xda7f6a806636cb615a9462705fa8a1b8b4430ced3231e6414fd68573c0b7d6b6",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xc1d1e9d2d3d6da50e099230081eb18d06e208bb9",
+      "collateral": "0xd9a442856c234a39a81a089c06451ebaa4306a72",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23517466,
+      "tx": "0xb6c85b1456b7c98cacade4b221c1e56553ab4ae14c547c94cd18b57f731487bd",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x25ac84ea6fa6d837954492cfcfe7b5602ac7294a",
+      "collateral": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23517468,
+      "tx": "0xc3c032e6171777687555b0f2e545916cbe2abc734465441b642fa8ac7a6c7415",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x4d86a8cecf8409266720b7d6a32f75c76e23868f",
+      "collateral": "0xd11c452fc99cf405034ee446803b6f6c1f6d5ed8",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23517469,
+      "tx": "0xd5471ea5d8fe664a6d59a3352d10d39513f0767876fd3c08e38b334fe6621384",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x3cb36055f915957e9184e2f0a102f2459f17e409",
+      "collateral": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23517470,
+      "tx": "0xf04a47167521d859c518d775e820ead35f45221c6c4b2993930eb9f8e574c8ab",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x5cd11fff7d131e5b4c61e3c6ee00a2d8a389aa12",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23517471,
+      "tx": "0x4b8f742352e1272cc5fb6a25634a49115b75b282a028c6d395d921d3c1dd64f1",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x2672bd427667d01b863f7737e775e0d6894aa59a",
+      "collateral": "0x657d9aba1dbb59e53f9f3ecaa878447dcfc96dcb",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23517472,
+      "tx": "0x09e8f8f5361a979f4bc29dedbd89ef1db358872901bec081ee10e8f6babfdf01",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x041027907e3cfca29b657f2b96c96eee16d14396",
+      "collateral": "0xe72b141df173b999ae7c1adcbf60cc9833ce56a8",
+      "debt": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "block": 23517473,
+      "tx": "0xda4fba72b9b8e61f4c745246403c968df8fee2c1dddbbd4c98d8f950b1c89b01",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x13760d48441607d7e952bf5409c5a814b02dab17",
+      "collateral": "0x8e0789d39db454dbe9f4a77acef6dc7c69f6d552",
+      "debt": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "block": 23517475,
+      "tx": "0x350e3e7f89f7ae61204861a551981b30b5e1a0c5b0393548d435ecaa96775cd8",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x491e8732642304996030d8669d708b3b3a5fa787",
+      "collateral": "0xd11c452fc99cf405034ee446803b6f6c1f6d5ed8",
+      "debt": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "block": 23517476,
+      "tx": "0x36318a4f210009a826c6a76760431f626d6377339bf8d9c685766e8614032fab",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x6cd1a19a8be20cf60d8df14ded29ed0ec635dc97",
+      "collateral": "0xa1150cd4a014e06f5e0a6ec9453fe0208da5adab",
+      "debt": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "block": 23517477,
+      "tx": "0xd1e13a577f76bf57779ca697ec3508fe66e825a54b3ac3c3e4fbcf474830e48a",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x8a13a2af707e7382a4a69b3c0e233d745c553cf7",
+      "collateral": "0x5982837d2d138af78a42a92f8f2f6863bb25f129",
+      "debt": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "block": 23517478,
+      "tx": "0x2b55e4056ed55a35bb79fc0387ce483855a1355362964c766f41ec2e9abb3331",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x71ef8b44013c5e45b0043d794ab57fdb8e9ac06c",
+      "collateral": "0xe6a934089bbee34f832060ce98848359883749b3",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517479,
+      "tx": "0x8a0faa9058e6fb80c831b4129d0bd853eaa60281f210e6d163295484766dcfa6",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x49f24539e4407b6eb05b0a20afc3d862df8b8224",
+      "collateral": "0x3a70f0c696dcb3a4ab3833cd9726397dd61ac85e",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517480,
+      "tx": "0x5f5ed7fb1dbd78ce13ff526015b85a323b324de8e1522e1cd741a40004cc7a35",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x19c8be09c069fcc7be0295c83207aff04425f0ef",
+      "collateral": "0x711214da1a94f478b96c1ca3d14a750f496f2a80",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517481,
+      "tx": "0x82292906a754cf5f9ddfef17dc3a913b874eac4b26c6247886315ff2cce15a21",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x93eb5dd72bf0d3984c65caecd37f8d61d5d3e90b",
+      "collateral": "0xd41830d88dfd08678b0b886e0122193d54b02acc",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23517483,
+      "tx": "0x25bd5a54666f67047093220a800265c30207701940fe11b44921f80512ab8f34",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xe61807bb882b63b3df7502fb7f49339d4561afac",
+      "collateral": "0x004e9c3ef86bc1ca1f0bb5c7662861ee93350568",
+      "debt": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "block": 23530245,
+      "tx": "0x86e64cf5ad2441583f9c0abbe816bfed1c41509701b99b8c0a83783b420b7f8b",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x55c564eab0c2a0ce484c500664a633c63cd821aa",
+      "collateral": "0xf469fbd2abcd6b9de8e169d128226c0fc90a012e",
+      "debt": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "block": 23530246,
+      "tx": "0x108101583940edbe77b854760453cd871f5f8c88013baded3bb1e88170fc069c",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x41985aa97c6ab6176aec391393ee5ee0814e8df7",
+      "collateral": "0x238a700ed6165261cf8b2e544ba797bc11e466ba",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23530247,
+      "tx": "0x017fe6332b1b22a6d9bee513da910b92d6b0e62b02d500d9f4419fd64edbed45",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x0c31a313c054001a3a03513a44739bb1c3edb8fa",
+      "collateral": "0x11214ad8159a315148d98eeece228ccda8b1c6d8",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23530248,
+      "tx": "0x522b0338875ce42d5d15ad0c12b1a449676fcb5418a297707f734c922ac99f4f",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x8670c753ba08caf010890798fdfceeb8fad96646",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23530936,
+      "tx": "0xa99359a95a939cd5aaa68c56ba820bce7d491a952a9030e39bd608d615ac3206",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x2b885440bfc0cc1356e36f663ea3cbce0f2a0135",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "block": 23531721,
+      "tx": "0x1f3393c3915a603fa4ff9ff1a5b78fca1fff2ebd9d85c3b7cbc5907e594b39b8",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x21b4acaa0307273c16665c431a387e2f8ccc063b",
+      "collateral": "0x1c0c0da2c46a36ce5537175477252e7909032710",
+      "debt": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "block": 23532365,
+      "tx": "0x97539624846cb1b2e18e886322edbaed0d518b67f5ad80b8b55a312d5e8eea2d",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xf8b740d3fbb217b7cbf9732c9dd39fbee8b933bb",
+      "collateral": "0x7309e1e2e74af170c69bde8fcb30397f8697d5ff",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23574118,
+      "tx": "0x965eb6c516c1497727d7ec844dde236484f3aae7af61d931a6800c159e3ccb86",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x3efd4b6cef1735e56f84acb3d617a894f3b5581e",
+      "collateral": "0x91094d333e018f81874d62e27522479bec131b5f",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23574119,
+      "tx": "0xe67772ae7eec74064ec8f26e11a5736cf4d5c81438bbcc04759d46f1f70a11b1",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xf06d702768968d50af659ea53194164e0c1226b4",
+      "collateral": "0xb64c014307622eb15046c66ff71d04258f5963dc",
+      "debt": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "block": 23594916,
+      "tx": "0x66f8b9999c1d9de83760de7908ccc727280d4d7480cf2c311d07430e53e00bc5",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x0e857fedaa3c6a48ea0283de7d1692c7373afb12",
+      "collateral": "0x1fb3c5c35d95f48e48ffc8e36bcce5cb5f29f57c",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23594917,
+      "tx": "0xa923d765f5df33ad133acd82c8c2d5b36728acc31f47f869b7bda1b0df6a4367",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x91591166340c497aa29a7173e56437899bf53dcb",
+      "collateral": "0x53f3373f0d811902405f91eb0d5cc3957887220d",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23594917,
+      "tx": "0x505ed2a6c6eb98bbe8c3a599f8c768c3295556154a8e4929949a19f269ca8a67",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xe2d7d0ba6c289ad819883914ee3fd9d34d5d641d",
+      "collateral": "0x3d7d6fdf07ee548b939a80edbc9b2256d0cdc003",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23594917,
+      "tx": "0xc46633415202924af8edb4a1433a5a26b176683f4acad98c7c3d536d042b4ec0",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x49cc18c245736bf1ee660c2c0f288189780bcb9d",
+      "collateral": "0xc58d044404d8b14e953c115e67823784dea53d8f",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23594917,
+      "tx": "0xae219e2579f7a94ab997c95efd390dfa6351a11816f6532867bfae9a5c97a129",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x9e4db7b9a1c3fc4ee7f1ec8c482d7f1615a81397",
+      "collateral": "0x3d7d6fdf07ee548b939a80edbc9b2256d0cdc003",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23594917,
+      "tx": "0x9840775afee154f19783666065e928bf110cbc7b79f4d579f94e6516ac8ab7c4",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xe48111eabc0df4cf70d14fe4dd8050e29ac0b9d2",
+      "collateral": "0xc58d044404d8b14e953c115e67823784dea53d8f",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23594917,
+      "tx": "0x73b18de6deaaddea9bc1e9cbba54fe8c924042e36c24e0514ddc66c29baac1c5",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x5ffdec6012edac0ce19f9b44b4beb346060451d9",
+      "collateral": "0x004e9c3ef86bc1ca1f0bb5c7662861ee93350568",
+      "debt": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "block": 23674091,
+      "tx": "0x9eaaaf41f4a136a77a9c4e0c88109fa37fcfe3e4dacdc8b67e5834445013d50e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xf3d17b0e543dcf98a0eca14722ee6c7971498094",
+      "collateral": "0x8236a87084f8b84306f72007f36f2618a5634494",
+      "debt": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "block": 23674092,
+      "tx": "0x2892ff8d5ff12c9a6f0a18154502b9dd49337d884c8187de7d0286cbd92270ba",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x9215fd245bb9f017dc1fb4c84b9a9833ab2244b9",
+      "collateral": "0x12b004719fb632f1e7c010c6f5d6009fb4258442",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23674093,
+      "tx": "0x4e5af76ce0ab66ba7856ba08081dd757dec751c532819b3dade973c57fb21a3d",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xea3c3ec4db0441fa7c116092b7bbcbd842d91d99",
+      "collateral": "0x12b004719fb632f1e7c010c6f5d6009fb4258442",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23674097,
+      "tx": "0x4e4d8abe32ce69739610bd87bc392a7be35b0c889a02cec24d3ed3b212a5d2d0",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x2581d2fc655c0f7b63f7e1358c0df52f9ca04274",
+      "collateral": "0x48f9e38f3070ad8945dfeae3fa70987722e3d89c",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23674097,
+      "tx": "0xc13b89a29325184f6bbf261c2dc840a04f6c76ba6ee36df263fa8cf50197fb70",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x7d88090bac1eaaf2836ce03ed2ccf3c4ad9324f5",
+      "collateral": "0x48f9e38f3070ad8945dfeae3fa70987722e3d89c",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23674097,
+      "tx": "0xb0e5a5c1ede803f4b6319fc4b46b6891115287dbeaa80539699dce84a44f92ff",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x93bc09a13a83ca22e8870d0bd75dd60c6ed29439",
+      "collateral": "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23674097,
+      "tx": "0x2b0cce81e8e81487ebe47fd8cc216aefbf18e0f9479ae80ea1264384bbd92a3b",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x1ec5a4c6d9265162ecb45efb90f6bf9c66dbdcdc",
+      "collateral": "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23674097,
+      "tx": "0x65de2d514a55add41c7288b3948d9c59ca3bb2e40a8f67da4be40b7d5db7c1e7",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x1b7f1fb1ac54396b3039a817714d8a7176099328",
+      "collateral": "0xc06036793272219179f846ef6bfc3b16e820df0b",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23683629,
+      "tx": "0xef56fb84fb95336b68f9e220a7375ca3df65a92110f0634fc9579e114609dc9a",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xba0426dc377949d73f13b3604b01c3b56770dc4b",
+      "collateral": "0x5510b080449d5e3bf345b6635ed40a35b36b081f",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23683630,
+      "tx": "0xa1e78c07655fa516adc85f41fd1b438ef5ecaafd9694f43ab48f0a98c16cc109",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x3d8e497c9ba338ff8cfb3fda972d5bba8ed874aa",
+      "collateral": "0x5510b080449d5e3bf345b6635ed40a35b36b081f",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23683663,
+      "tx": "0x0874e52d6f790acf5ba9d42ad20973a237870636d808756292323f6907b8aee7",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x87ab9cad0191f3b5b8d5f8a69968b48d0d0b5593",
+      "collateral": "0xa19f6e0df08a7917f2f8a33db66d0af31ff5eca6",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23694963,
+      "tx": "0x64f33422dd305652e6341607a184a387e9e8f40b7a622c759f0555641fcb493a",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x7f5f5c683e4cf45b8e132c2053c4ddcd1c9ff9c4",
+      "collateral": "0xa19f6e0df08a7917f2f8a33db66d0af31ff5eca6",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23698188,
+      "tx": "0xe0cfb1e11598dcc8ddc62ab22b6d280e0193c6ceb08ce11db138db74ae92e0cf",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x7183e223f3ab8dcf903eb1108ffac495a179e3b0",
+      "collateral": "0xa19f6e0df08a7917f2f8a33db66d0af31ff5eca6",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23698420,
+      "tx": "0xfe6306d2435c04d6efba8677d0647f77442a5408fc15fef2d106444ba844b89b",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x4f379b1e5bb1ec6230d586347d86bbe305774032",
+      "collateral": "0xa19f6e0df08a7917f2f8a33db66d0af31ff5eca6",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23702801,
+      "tx": "0x28aa947f7fedbb8c2dccb7b5c2d00095cb6aaa2b698a22364547205c5355be2c",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x5aa19cf2c79d806d18ee340a86803f42d3d45859",
+      "collateral": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23702801,
+      "tx": "0x40a3d9bd9e41455aab9f2ab091d1ae70eaf297ea7fb1366058f8eefb9739014e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x6b0e5242107203f2673c686bf64c7a5f622006ac",
+      "collateral": "0x1fb3c5c35d95f48e48ffc8e36bcce5cb5f29f57c",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23702802,
+      "tx": "0x127b2269bf7fd5508e358d1a7b0ada508b61d2fcfb497fbf2a803a6c89d1cce0",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x6fee561d4fba68afc44bed3754d366bf2b14e1cf",
+      "collateral": "0x3e7736d0b1ed0f6a0a555355b72c2c2d416564e1",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23718023,
+      "tx": "0x0bde10b7cbfdc648f6f0f2256beb5f8ad287d2a2082272d1b4eeadd76779b710",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xce68906877c1cac6fa5fd8e63b11657a60ba4416",
+      "collateral": "0x11214ad8159a315148d98eeece228ccda8b1c6d8",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23718094,
+      "tx": "0xb716926717a16f758f7367bc89df09476e5ef431d87995533d46a91dd75c1087",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xd0ceca8b1d8b04be7c146a2b3e5275e0297ff82d",
+      "collateral": "0x3e7736d0b1ed0f6a0a555355b72c2c2d416564e1",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23718732,
+      "tx": "0x96f904b39ef85e635abb0992ebb2404a6dca5bb8c9e51fd5f04f790feaeeef5e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x5862fe92b1e2d00a75a47e199e912c99546370a3",
+      "collateral": "0x11214ad8159a315148d98eeece228ccda8b1c6d8",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23719376,
+      "tx": "0x22c03482635c64fc2bd6e8348e4c1505423c335a7366c334f131d67e16259cc8",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x591f1c49dbcc5f48d90020475ff12bcd67512b06",
+      "collateral": "0xcba36ce5f16fdf8be5177a3ccbbb5580a573226a",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23726859,
+      "tx": "0x66c7d1c766879548388b2759d4fb19395b89ce43dbc3f5053d617466981b5c3e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xa780a93e8c308d830dc108299ab13feb79894bcd",
+      "collateral": "0xfe0ccc9942e98c963fe6b4e5194eb6e3baa4cb64",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23726888,
+      "tx": "0x15cda12444b2eade57cc776bdef45efb4d77461e494f14b242a5b1463b3f521e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xf5cfb7a4dbbb401ae2ae03b4fd9f07c5f2ec2b57",
+      "collateral": "0x4956b52ae2ff65d74ca2d61207523288e4528f96",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23726907,
+      "tx": "0xde9e4b1ce1ab3f1e36341f07a5458639ff3cc7516f74f7faf2cd910cbe7a7535",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x3df70ee33c3e39aa5a25c1680d308fc9712303a9",
+      "collateral": "0xc06036793272219179f846ef6bfc3b16e820df0b",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23833223,
+      "tx": "0xa6aff8a0ea53b754454a5b0f00ffc130d2a7314ee809918cafab80712f08df97",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xd2f070f8286b03356fca560f86aa6d8e6cbcc75e",
+      "collateral": "0xe8483517077afa11a9b07f849cee2552f040d7b2",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23839598,
+      "tx": "0xda49a0fd47506b1f722f9327c9a3df32a2852710ae15be8c1ab39f917203bd63",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xc5567d84496cc2aa86cb7de846d304aaa3faab23",
+      "collateral": "0xe8483517077afa11a9b07f849cee2552f040d7b2",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23840340,
+      "tx": "0xc593b6aafaa61a225fb488a2c2b538853eb43891983800f94285a72e4863cbfb",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x7fa18408f5d0528d1706b6138113bca446131531",
+      "collateral": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23873568,
+      "tx": "0xd8ce9e5c2d3eb88334651014d71c38fbdbae9c60e0c2dfc6acd712c1657fb921",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x361889d249ffb92939050fc229cdca0f7929818e",
+      "collateral": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23896414,
+      "tx": "0xa87946c971a6f630cfe43b4aa05131bf8a33a85e30632a7fddf725f26205be8a",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x08390658bc02c163559522a044c406d34c0ab6b8",
+      "collateral": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23896425,
+      "tx": "0x6727fcf54019edc3d895a88478c1462e02ad1c25bb386ce61bcbf2e49cc3f621",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x014f402cc0fb6c61c71c7f89168d2d2c249e8d42",
+      "collateral": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23896466,
+      "tx": "0xddee1b58d307a6999b6e93a2fdffdad65593c6a86f2333e41e879bf95cbe6903",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x05fc09bde1c0d1e33c55698d10def88fa2e19c67",
+      "collateral": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23896477,
+      "tx": "0x5011a8ec3ee43c241019dd5797890e4a337da3c0f8f2a5bdcc57ccb3b58e3aa4",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x464e864a73a6709d8c10ce2c7684b4c743014131",
+      "collateral": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23896488,
+      "tx": "0x9afb439f7ff0d4a5405d755f22edb8c63db49455a9afa62f633db52348036688",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xdd349006af9080126d0a59953c9ed3c19d1578c5",
+      "collateral": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23896503,
+      "tx": "0x08a9552e10fa85f5104c9bcd2e50c69b8c39b3127e402db22946a1e0cfe15265",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xdf00eed8274442e51b7552f99b40091f0fd01111",
+      "collateral": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23896523,
+      "tx": "0x6b889f8bdf1f4a45fd052f624560d1cd6fd7e36c29288109d70c39a0521f1582",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x9e1cbf7bde78078a75228bf26f850a99712dde47",
+      "collateral": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23896530,
+      "tx": "0x328bd84991322bc146b9d78a74db1e268aa4ce86539d46101fbdcc0490106b04",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x1fa88b874b97096498862337f30610c440d63a42",
+      "collateral": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23896537,
+      "tx": "0xc899719e2586a6770048ec15e07ee1814743f937f9fd875f233a388c211fc9f0",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xa0cc103b19e29ff00430e412f1edf5cf374f719e",
+      "collateral": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 23896543,
+      "tx": "0x6923e489fb021c457f8ce8d1287dbbd9f90afd5cfde46a09b3a61f7879f29f8f",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x4ae0c4770f89a053c14deb74af483434a39fafcd",
+      "collateral": "0x657d9aba1dbb59e53f9f3ecaa878447dcfc96dcb",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 23931328,
+      "tx": "0x423a59cb56b00f1aa8aa89ac6d0fb3610d90b5b370232497a7a08f3470ceaa4a",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xa4ad55b490637dabfe529b6df732cc6d90915beb",
+      "collateral": "0x9a34eb848c06d438d8747060a383dd13cff33317",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23967439,
+      "tx": "0x42fa6e6ba97443236a3baf03363e5512132ea0ca619be3cf180ec28e70b886b7",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x7326b576fa885111cf17bc3c33015a5150d64998",
+      "collateral": "0xb2723d5df98689eca6a4e7321121662ddb9b3017",
+      "debt": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "block": 23972546,
+      "tx": "0xf3218574829ed5b94ca7ee3ddb9ac71a6c0f4bfcd4c026a819bf8c5f4c6ab562",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x44c1d4c7e85083626dd6d8a58cd911378a0fee56",
+      "collateral": "0x7e818c8c07aeb2aa297c9510f94e18c9a7a05ba4",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 23993874,
+      "tx": "0x57ee4a2339ab84b08c80281b09860004f94c693cb7a77a1fe71dcb4077860fee",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xea563a873a5cee06775c02603a59ef94303c157f",
+      "collateral": "0xa3ca88cfb7bbe9cfbd47df053ffa2130c7e6f770",
+      "debt": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "block": 23993880,
+      "tx": "0x2d17cdcb518dbe7bdf6f7f2f346b1c16702546152a380d7375140305629eeea2",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x42219c89b752ca7adcfb646103e3127722ca58d7",
+      "collateral": "0x97ca796aed60a4e34a7d7878f399b51e8718fbf7",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24001598,
+      "tx": "0x0f95736474f0c820025e1976c06f5e9b61e4dd58a15d62506d14690259b18072",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x005f4401c994d82e4b84f30629395dec78584a48",
+      "collateral": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "debt": "0xa3ca88cfb7bbe9cfbd47df053ffa2130c7e6f770",
+      "block": 24036335,
+      "tx": "0xe6cc287d191c2215fc5b72ea583380f237f8b78988dd81afc32c46edd3733093",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x1b0f38bec2d90a5e88c62a8316727eb817607a19",
+      "collateral": "0xa3ca88cfb7bbe9cfbd47df053ffa2130c7e6f770",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24036593,
+      "tx": "0xfc328b7a29e8695118e6ffebbccf113090f87d65913ccc666debd1e95f8a48ca",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xd7e6c4fd81b72449ba2bb4cc4ca6670b31189f49",
+      "collateral": "0xa3ca88cfb7bbe9cfbd47df053ffa2130c7e6f770",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24036624,
+      "tx": "0x104210a6381cd9212d2b12a1398b98c253798f4bcb034e309bad1c74cc8b8aed",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x134780901da7b554a492f7ce6a11f6d89be588e9",
+      "collateral": "0xe8483517077afa11a9b07f849cee2552f040d7b2",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24086596,
+      "tx": "0x1d1b8a595e3b5b4d7cfaa2ddf83bec1d254edf849fce231018744caa0f639685",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xb63b3460fa52aa33c11af1402a906c9ea80e04d5",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115149,
+      "tx": "0x59f80f85a27c962f39d04f3d89aa36523581198417e2b9ce23735addaffa4b02",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x5a024ec439e6d8866b9d8dd4ff7c098054672b6b",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115150,
+      "tx": "0x5660ed812145e5c2008c4161d533645b4d0094b359713a609543b0e2b39eea3f",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x7be57ff8f7ac2893cbd8646fd1ad59cf9fc47cf2",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115151,
+      "tx": "0xc327548075d1b68207711684f20553ad769ca1aacc56e5b9e22862492f7f40bb",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x446d887c247acaf79a936ce49fe8588bcdf5756e",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115153,
+      "tx": "0x01f45cb0df0b9b893a71a6b3737a4ab6a068ea4b51fab0f7ee8b0e7a5ddb27ce",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x536e9a90e17b41f8a85ddae429134ff55a3fbfbc",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115154,
+      "tx": "0x69db0a8586a8c540366923c5812604a2a728ab3dd67efbf46e7244f4f6787701",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x9fe0791b5997d10807284cf2b368eea368bdb5c4",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115155,
+      "tx": "0x24508d3ccae5ffa40165461fddd6c79f1779d80e759a79aabe131c4640ce9589",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x5468072825df1d14b8ee6a9546a40449974c22ff",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115160,
+      "tx": "0xb040a5777f8b0ec75bb4eb2187f8b7a8aeaad5c79fd43b7a2022c3d57d72d1a8",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xe18b62453f11e9941c3aca1062f4109a62361ec3",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115161,
+      "tx": "0x29b3974ababb4eb2625b4ca2f624ff0a2781142701026c297ec058842ca1bed5",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x315ba0f401b383ef43f36d4795b4b5a629e4462a",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115164,
+      "tx": "0xf8ab787273e94d58f117ee1de0add9b66f72a0af6e5db4863528b58d1f53344c",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x5fdee187feae1b3927a8c991a5e5387a13047f1b",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115165,
+      "tx": "0xba32862288d745400e78735abf870996f12d3845ca802532b97eccff95d611b2",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x20f11d897aa2edc0fab00786c2e9c044999be192",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115167,
+      "tx": "0xcff3853b1f8d776d9ef5397d8497d71ab1178b3359593efcbf3e2e657b3c5798",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x60c58e134bc182377d487d6b17e0516d99471830",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115168,
+      "tx": "0xafb7390bb1cab9e2ea2dccbe7bc0fb292e3ea2c37900f7305f09b9bf0b8b85fb",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x59ae7ce49bb2e429525b539c29cc25027f265462",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115185,
+      "tx": "0x314ddefb53e412cf37330293d319b2e60e20537ccf1efe52567afb068f202d8f",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x3b3526d52ebe9b23853f631ad9f2b095f04604c9",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115186,
+      "tx": "0x09f302b06fcd41a8b0215984580c5f87739581da174e80dc1b232571eb48e841",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x8922f45aaf4a6091bb902e8719c92ff9214d6546",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115188,
+      "tx": "0xa90538c16032a5ee44ff5cce623e539354ab52b21bf35e364a5f0889d35ac8e5",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xb6ab56aebdb7b92f843c5d3c3576e3a096ee0ef0",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115189,
+      "tx": "0xaf783cb3ca6cd62e98ef28db70037c35f30eea14b080f24ea5aff4c123cdd3a9",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x39d1595f6e755c3dc6f25970f9fd7ae96331af50",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24115193,
+      "tx": "0x0fba60571218123d971285c6e6e347e3ecbaa55155c806206d6e1e3e824a8f9d",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x157ecb7290b3a9ebc0718547bebc6ae5562784d7",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "debt": "0xdde3ec717f220fc6a29d6a4be73f91da5b718e55",
+      "block": 24116240,
+      "tx": "0xa0c3e68ecdd7482b6b3f03723646d304748b531580daa7c37f677b6495a8b523",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xc4e25d7307ce3041772ad1cd0343756c160bda71",
+      "collateral": "0x84013d1a574515b6a05a0e2392584d445d39d1df",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 24122453,
+      "tx": "0xd08072d0c6f50b0c2d65812fe5f9b8f3a188053d28abdb6173301d05b2d43127",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x2d7d41a7ce11abd3d77773cd43404d07109e65c9",
+      "collateral": "0xbb51e2a15a9158ebe2b0ceb8678511e063ab7a55",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24128960,
+      "tx": "0xd777e4ee04f6ca9bbb6f899682757ea0bdf360ffc83c4088afa58213066f13a5",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xcb81fc813e09d090781305ba71f0075c01a3a762",
+      "collateral": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24128963,
+      "tx": "0x5d7bcb89037471e964ab0a54fa635e3c329addf4c1fa85fead0dbd58a6a459d8",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x0716d9a256ebbe995b74d6ab75f4a0a04e8aad42",
+      "collateral": "0x2a8c22e3b10036f3aef5875d04f8441d4188b656",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24128968,
+      "tx": "0xe1473d5ea8ba5b4b2a38eaea87198534cbc0ed56e6aa51001424dd730230cb8e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xb20a66e8fed8688977c61d4f80ac6afa4a32c183",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24128972,
+      "tx": "0x24bd0e7054e7a10b006891817b1234002fb054b7129c0fcbf93671ba2e0665c4",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x49b88019c84d50fac372fc9391a955b8cb761f97",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24128988,
+      "tx": "0x2c37e04eff3a763d337cc2684d691e9bb1116e1c86bba77d7fc864da62b0168c",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x63b18c9711e3b004a7cba93fbb54bfa902e2222a",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24128990,
+      "tx": "0x7347c401373333211ad7d33d2e689c28afb125b1d069a8d447769cb8b154b338",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x6ccc3a0c1e3fc05144afe9b949e869973d7f757c",
+      "collateral": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24165333,
+      "tx": "0xe8bfbc8aa9e1a8c1d71a679bcd9c9d218a1f5daad67f6c3bb34fc1d8d2b89dc0",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xcdaa56ffefe38e83270a6e04f9190343aaa99c2c",
+      "collateral": "0x3eaa0f0f0a5d3d595ae4e4b0d27f439d01c3e7b2",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24172398,
+      "tx": "0x8cc16b3e669bdcb8d60eaaffc09386dabc0defd2193ee9495784e73b864513db",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x50b48b322c586b3280386f059fcae83693abf532",
+      "collateral": "0x8209b01357946a64a0793e9773f6f3fe5a5f2526",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 24179565,
+      "tx": "0xefe5b9e66cb58464f51ad47829b4e461f4341630a132da2aca9e64a66e2d1b21",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x9e34788d243b2bbc1143800f6eba2eaa88ceaea7",
+      "collateral": "0xec4402d1389e749c14a7caeef3e4c1f861e09bc8",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24193934,
+      "tx": "0x04de81fecb21711c155b87d1e3101f50da6900ad298473661b1823b6dd087b48",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xa8730c12373b94d482ef0157f06f65e548e43ebb",
+      "collateral": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+      "debt": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "block": 24222236,
+      "tx": "0xc579a2e7a059ef35b9821b3a5875d8c9435e9b6a1f90cc5b697ef2c7f4d66785",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xebaee8360a6be2f7b9b8f6853c345866caf1aa28",
+      "collateral": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24222249,
+      "tx": "0x9d7f9efadfd13e8d051fc9325c02263beeba40fbd043c941fe20a798a6b75148",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xd9a5f29db2adc7186b2d68c2ea0bb9ffd5395cf0",
+      "collateral": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24222250,
+      "tx": "0xa7f795a87d671b9deae2d3e0d4de5274c3a8e3a7e59a214ff139e84cef92ecef",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x917e84615ced8766523660c7197a91b32f5f7476",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24224268,
+      "tx": "0x7f85de55c1dced504e8336dda338133741f9f2a1e3b055c5e98c7526dce4c03e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x7373443c70576b3a9a9e264c03b182db15fbd83a",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24224269,
+      "tx": "0xff29fa42e10a352f4c28ddf378fc5efaf241443d30963b0a3434472d4d5c43e4",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xd279e18719257644ad71aa4b0043c94596eafaff",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24224270,
+      "tx": "0x7d4dfa9f83159dbad3378d735793e1bbfecfbb888f4683205865114f5e7c9214",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x02ea46838dd72638f11f432c5b953dac0a75baf0",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24224458,
+      "tx": "0xa2efe1ac72a1411aecf3728c09d40f3fc4c91427f05f24e650cbda03e1238e56",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x8df951cd541958bef846c4260d040e3eb6e68ca1",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24224460,
+      "tx": "0x7c843ece1a9eac1c0898ea5cdb8cb5eee5191ccb26cd40cfedc9aacdde472772",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x7488fde35075c581c0ac74ef02cbc31eec066e3a",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24224461,
+      "tx": "0xff5c3e9874b6650af5261bf3b6164669fe7f47980219c410c110ccdf06a807c0",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xbfa500fca0b71fb9dd58bae59babf09c3f678895",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24224541,
+      "tx": "0xf07de7ca3e08bb72fe16d1ff7e9d5e4427d5c4b5941341211a164112af95d34b",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xa398f4904b2688d257f3615e09c4b62ed7d88957",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24224542,
+      "tx": "0x19260c3c44c6023004653d3193fea3b5cca2f7804722f01298c0aafc7fb7fa5e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x232be5b2ad02d359ef53ba008d6f7609da46f301",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24224544,
+      "tx": "0x0d25bb0eb8d3d455c125395ce7928bfe8c13cd08c43d839edc0c826eae0256b3",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x337dc0bdeb97d0c2621368df73804f85088b92c5",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24224545,
+      "tx": "0x35f873a2cbed177066688d7fac4ec3255b0be48c9d8b3909fb62970a26458b08",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x98bf7a2675d60feab16e1edb084967c20ae6fbe1",
+      "collateral": "0xf6b1117ec07684d3958cad8beb1b302bfd21103f",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24276831,
+      "tx": "0xf7ff8213542c81f2a9ebce07749eae66ad211260bcd405f1594e7bbb6c6aee8b",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x50bc20c150b50839270bdb1ffc56ba628a939d92",
+      "collateral": "0x0e397938c1aa0680954093495b70a9f5e2249aba",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24276834,
+      "tx": "0x7509eaf80f2ed7a4058df75525d41df1a4f9f5f55eb8b680489b9b2e08367a24",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xde125b20c64493e4b74ca91b37979d3977a3bfd4",
+      "collateral": "0xfedc5f4a6c38211c1338aa411018dfaf26612c08",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24276836,
+      "tx": "0x52bbd17a9c9904c76bafae07da06329f47c0e1b6749595f233816b9e19ff1e44",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x1f5feef78d7186a718f779a4282cad33d43825e5",
+      "collateral": "0x29fd7180e5cced14ad148c7997e6b6857a8be86e",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24279920,
+      "tx": "0x4961f73d19a0316ca9bb75b78c3b313e7a9759c20ec9525885f82de0cc5b34d4",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x6abb5288f402cf031eb0870f1063546dde1ad71e",
+      "collateral": "0xdc9a5a2e3ce7ac881fc3b28c629c05d1617d1c56",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24287383,
+      "tx": "0x2f59c8dd83f6c1955cd7ae79ab1581d76094db8c437c3d099eabe5f2fbfcd310",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x19c8824492a707fadbce03faaa8fdb52adc1bda6",
+      "collateral": "0xdc9a5a2e3ce7ac881fc3b28c629c05d1617d1c56",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24287484,
+      "tx": "0x47ed2fc6b40eaee9c8a44eac2a39e77a93cb4a40e294729d837a69b524d6b345",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xa4988e12444a67733e39f7938ba9d122899fd72a",
+      "collateral": "0x3de0ff76e8b528c092d47b9dac775931cef80f49",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24329842,
+      "tx": "0xc84ee518fe873b147962edce24c9487b7649db6863ab63f7da24244b2435ecef",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xe7feb0ca136566f08d2a02f322f036b46de3740e",
+      "collateral": "0x380e68536dfebafee63321d25e9dfefc67d0fe71",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 24330067,
+      "tx": "0x9f105528fb71df5eab6ce8bcea091528389625d5a84151cd5de18f074051b5cd",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xb8e7bb1909cd82a4e3c11291d4ff126530b0714d",
+      "collateral": "0x67aeeed39c1675e0df93ad8bab543b17992d433b",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24337102,
+      "tx": "0x4383a0f4bdbcae7576d7ce095400b4579b0e6a9b8ff5f13ff20eea7f0cb1f3a2",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xac024663cc888ca5fb5d89faa29857c1b266fabc",
+      "collateral": "0x928fb6ed39100a92b2480f5cbb93453f98d9f4ce",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24337110,
+      "tx": "0x002fd6ed8375b24d34aec1d5fd67eae2b91eb75012134136495f28586c3022da",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x14ccb014d6a8294bd77db3aca229c5730e21ef59",
+      "collateral": "0x2d3c279e5fcdf5b793c0a75ed90738d7369b0b83",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24337111,
+      "tx": "0x60c452a581a94eee94fc1977b4797fb1ecac2d22076984dbc384b88594f15837",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x4eabe5d25fa9127d7dd6ca72754575ca556a91f9",
+      "collateral": "0x5d99ff7bcd32c432cbc07fbb0a593ef4cc9d019d",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24380259,
+      "tx": "0xc78783a20f72ea7f1b566e2b373f8e7821df4aced5fafe49343306c4f1bef53a",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xc894b068d99376d6abf8a9625667cad2d6e5eab7",
+      "collateral": "0x01ba69727e2860b37bc1a2bd56999c1afb4c15d8",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24380496,
+      "tx": "0x5a1dafdd0987e6b411037551496c185415db646e611ba9af61074c7c098ddf91",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x776b9a6200c0f29b6c862e4d8e38a99ac3272110",
+      "collateral": "0x01ba69727e2860b37bc1a2bd56999c1afb4c15d8",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24380497,
+      "tx": "0x03d6ea145ef3402b533937509f9a85aded764f8d7361336016c1d9513a32554b",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x569b34e478b28c24f6a248077962da34f1efb7d2",
+      "collateral": "0x3db228fe836d99ccb25ec4dfdc80ed6d2cddcb4b",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24380500,
+      "tx": "0x5d8d972025bb504e5030018843ead0382f818a341fdc0db10acaad3b033f01c8",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x48db8ff6a2bd430dc13123c33caceb6a5c6f7c62",
+      "collateral": "0x657d9aba1dbb59e53f9f3ecaa878447dcfc96dcb",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 24432408,
+      "tx": "0x5fccf012816b1bf4694171033161e0501fae1f0691f849627916fa9399f8746e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x0501755e82d9f970cf909565ec67bec80a214619",
+      "collateral": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "debt": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "block": 24524377,
+      "tx": "0x04030e99cb503710d067313c51a36d1da215c939f2e946a64c560f2780da344f",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x174a821902a9db9396d19f55a4d481cb1f0ae807",
+      "collateral": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24525245,
+      "tx": "0xb551c7eeabef159ad6db4d7edf004ccced26f5a6e78d894ec5bb3d2e59af4e05",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x299e45fb698b0ddb4a064b7b7126fb98cec96fbe",
+      "collateral": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24525250,
+      "tx": "0x17b4364217802d177d6ea74c5a54d06f50671d608d1c4a303335e09d3103817e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xa5497b8303ae533a04e6593324d61fcdd117a052",
+      "collateral": "0x12b004719fb632f1e7c010c6f5d6009fb4258442",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24525265,
+      "tx": "0x6181e7568564c5f249bbf298e9f3642e5599d4b504800b1df9bd1364a91a9400",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x288d8378dda3505e6589b2848e3b37ca3a992904",
+      "collateral": "0x8236a87084f8b84306f72007f36f2618a5634494",
+      "debt": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "block": 24525360,
+      "tx": "0x002c29f8157b04a7725f581b4b5c46c23c6e5d53126de114b5935f2a4ffbe282",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x57d9c0eb7f025058be8c29c9fbf43d716c41806b",
+      "collateral": "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24525406,
+      "tx": "0x210553b868d9fcd82ad12aabed9ff9ee46b3b95d63f0206c30eacc41bfb0e37f",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x1de8d504882efaeefe7203edbdf29a4a9f693161",
+      "collateral": "0xbf4e3fbe8b60062a00c7a6b1d97d0d49c2971a19",
+      "debt": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "block": 24547333,
+      "tx": "0x7678de540df0bd97ee858ad190ffb7be7e59bebdd4aa189336f2514baf5693e2",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xb30615dce965d4ffc86cf883a5607bc3ff283c61",
+      "collateral": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24668871,
+      "tx": "0x125aa05040ee7c7d2f4ba238411aef569dc16928661b40da116c9b00f596e61f",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xd13cadf95a750481eb4019679b813298930a432a",
+      "collateral": "0x4aa8949bb47da4b4f27345404ba1e5e7ea90bdb3",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24717005,
+      "tx": "0x8552b28e053de7c09cbcdfbf18ed4d55c978805fb4f11e980104fd9cf53bc90c",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x67d3dc578989e1ea202a6909d7299b41acfb414a",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24783080,
+      "tx": "0x81798e59d81a8a73f4c919a88954e902d76a556f2b08f2fa04d296889ccca75e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x598f6decdf9b414f1a7ead76307aadc8682a8c70",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24783084,
+      "tx": "0x23b469477c1d8f2d3440a109ad984653c1590299770773f374cd8d7607901686",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x4107c6b9043be7bdf04ea54dd932838be8260f6b",
+      "collateral": "0xeafd6d38f41f882bcfd5feaabcccc714b983b701",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24791263,
+      "tx": "0xef34b049c89cd0d82ba52f593e448674d059897c26ce1484228b9eeb70c0e5bc",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x875b92dbc616eddb71dc58bf3c108d7b0026443c",
+      "collateral": "0xeafd6d38f41f882bcfd5feaabcccc714b983b701",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24791267,
+      "tx": "0xae74e0d784cac98737754b426775ec32861348a34cc8e71a0862dfd14c35c6d2",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x1d1d240df9f77117bdf1b5e98e56ce0c38fc5aee",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24817128,
+      "tx": "0x29c56fa3b94a45eff7811b8cdcba4d24caeaf5eb40fd735fa062975521dc3789",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x0ecbb252647721115985451b793c986fcba843e6",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24817131,
+      "tx": "0x28a6933b1cfbbb2f8f3298fca46b5c1c0aca326d7019981608380083c7441a93",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xc03c089da25171c6a57e78618f58a3a82a1130a5",
+      "collateral": "0x9db38d74a0d29380899ad354121dfb521adb0548",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24817135,
+      "tx": "0x304e3aac8d42aed57b62aab8ed6c700f04621c2bd057202e497b35b7c573e55d",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x47ebea6558a793e2c75895a3f5716a188a77bc75",
+      "collateral": "0xf740a1e2392020e9dd6614664f11518a7b815b2e",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24826723,
+      "tx": "0xf0018200a7ef73c70a319c0b9358257b51c8ebf1707f9fcfd4bd8c5bb682c030",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x92be6b4ff25485f62a06853ccca0b908f136b53b",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24832992,
+      "tx": "0x5b0307f85778978720ffdd6c1db6d84e9dfb4364b8cd7942ade71aee335f3e83",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x5e5869f9aa441df6ad57a7f12761e1300239ca88",
+      "collateral": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "debt": "0xfedc5f4a6c38211c1338aa411018dfaf26612c08",
+      "block": 24832996,
+      "tx": "0xe5f7b2b56a0596fed6cff1420ff0b8fbe7aa9c472ac151195ca870e5967032b4",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x14c14d9a4ef2e9d6837855b73a7b7c97cb1f0d1c",
+      "collateral": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "debt": "0x0e397938c1aa0680954093495b70a9f5e2249aba",
+      "block": 24832999,
+      "tx": "0x2fc638300a0e1388aa1efd9408b92829a2c5f51ad69508afeb89dd6a1f14ed3a",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x38f35b56d4666013096b7aed555b82eab13ac87a",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24833030,
+      "tx": "0x40af16986a5c15aef7363b8a816b8a141d14d40c14b38bca215a1e74f91935fb",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xf11f2b854482483fd88246e7512f6f16f35ea275",
+      "collateral": "0x3de0ff76e8b528c092d47b9dac775931cef80f49",
+      "debt": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "block": 24833034,
+      "tx": "0xd88d1f4436d98aba787939f30efbe3ac2e758e2f04ebdec07c86ab0e010fa952",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xfbd0d9853d90000559f3dcc8694140b8726b716f",
+      "collateral": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+      "debt": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "block": 24833038,
+      "tx": "0x30d0e768c6a4603e690b4d400a547455b56ed273d7e4ce13f3514c3b006a420d",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x7e397dc393962f67b95da996c8be86aae52cb60a",
+      "collateral": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+      "debt": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "block": 24833041,
+      "tx": "0x46498c40ac993a98bdb84d6f6a4fb4132c96a554a0755dc497966065f71b20cc",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x56db9b84ffe492e642dd03212a790c453749d378",
+      "collateral": "0xf6b1117ec07684d3958cad8beb1b302bfd21103f",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24897861,
+      "tx": "0x3272c1235f810c974020af5d0eaf4ef47d28f55bfea537a0f31e41cc13c189e6",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x7a3f078d158869c40b148ac84c97afcea10b049d",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24918465,
+      "tx": "0xfe686ae6ec9b0f8207f8803472e872596a21c9c282d4623b122719549706f82e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x9f0e1c2f81d91eb9e7a1775345c38395141219e4",
+      "collateral": "0xfedc5f4a6c38211c1338aa411018dfaf26612c08",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24919162,
+      "tx": "0x871f8e20839c939f6997dd12d0c0cadf0591753bd7e253c9fd2a481d79b01784",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x8c31d3c36932bde7e08af44196850be8c28c2f62",
+      "collateral": "0x0e397938c1aa0680954093495b70a9f5e2249aba",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24919168,
+      "tx": "0xa4d62ccaf4b3ed013748afda5d824e5c38c73ea49cafef91128693a8498aa41e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xd8d8dd8fb693f9b73cc35ea580b858ec6f537c70",
+      "collateral": "0xf740a1e2392020e9dd6614664f11518a7b815b2e",
+      "debt": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+      "block": 24934089,
+      "tx": "0xb9a19388b7caf48b26d052e35eafa94a493e43e5eb2c5ca0d8152d69ce0a1f96",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x31a7bfe4c237d154015822dd5b603a39a306533e",
+      "collateral": "0xf740a1e2392020e9dd6614664f11518a7b815b2e",
+      "debt": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "block": 24934095,
+      "tx": "0xf137a70585e4a195af7abc816471bbcc0401181b864dbb855dd303ec757b3656",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xe7537ef782060fb83aed8a4f7907eb4b65ada9c0",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+      "block": 24934098,
+      "tx": "0x69dba29ed33890d046df782958689aea736c72b9dd19acb5d5366df8f9e3e515",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xd45952fadcb91ff24db67c095d75e58e13fe91f8",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "block": 24934103,
+      "tx": "0x2121ee0c2afc716cd1d4fd17395e98cb7c850e5cc96523ee52429548b6e4f173",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x148ffe0c1746db30c7fb01ff58f4e2a9f61c2058",
+      "collateral": "0xd166337499e176bbc38a1fbd113ab144e5bd2df7",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24934111,
+      "tx": "0xe2d49975f0aee55d5f195cf4ef69d3beef16a652556c6abae69209ac0e190d0f",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x367da44dbb3a8b7d2907a1e9c51cff1e348ba61c",
+      "collateral": "0x23238f20b894f29041f48d88ee91131c395aaa71",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24934113,
+      "tx": "0xcb5efb4c0c358c6dc98587a1431d8f7153330fe72b80903638bce49b234a8aac",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xaf7560124faae12d4378ec030b7644f16b370ccc",
+      "collateral": "0x1d69402390657308c91179aa184bf992908c1e08",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24934117,
+      "tx": "0xb82c4eb96bb8969b9138a2d94ed994bfefeb489546b1e7300ffa519660000438",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x964089e98fd07895303d84acf75ddd8c932e3c26",
+      "collateral": "0xc689f76f90fe1762fac55983ff25ae71033a84f7",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24934124,
+      "tx": "0xee73e69504ff6198b1f55d04cd5cdfc3375de4a624b0a7d3aae1b348e63f23da",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x81bb9628bff0360270fed9717eeb438123359174",
+      "collateral": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "debt": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "block": 24940860,
+      "tx": "0x3d871ed5bbe7499f1066696c4d2620c59f26215b8ee1b03cf2e04fd9c1d65ce8",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xfc724ed631beeb76d0b2981776a50be49b064260",
+      "collateral": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "debt": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "block": 24940863,
+      "tx": "0xce5cf73ce808aa02a5e7ba3c03ac9c1344126f183609365ae20642652162e597",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x313898fd492f10ca4ec54f8f7ba898f5e849c868",
+      "collateral": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "debt": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "block": 24940866,
+      "tx": "0xc143631c325ace5471ff5b823701318570d9d143f5736c4e61a5e1959e0c6833",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x5e4c27280f25fa416e47a150e95c0b517e6d7157",
+      "collateral": "0x92a6a01b07984de46c24e8eba248449beb8b1dcb",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24946514,
+      "tx": "0xd4aba6f90d16afb05a7d658628a864d55e2ce51b86be33eca0219b0d1cb0ba7e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xd6b90f2282e26b8bc3816cdbb3c9d4e1f6b423bf",
+      "collateral": "0x3365554a61ceff74a76528f9e86c1e87946d16a5",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24946517,
+      "tx": "0x9a4745e65f44e5af64f044cc14582eacc492c71bad0b6ec4ce317c29c1515288",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x4036493e7c6635cf0689e229b05dbab85e5b25c3",
+      "collateral": "0xbf4e3fbe8b60062a00c7a6b1d97d0d49c2971a19",
+      "debt": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "block": 24975104,
+      "tx": "0x951218a4418fc47bd34e52196efeaa9269fdabbc5cd464b19b1c4382e7a377bc",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    }
+  ],
+  "B": [
+    {
+      "market": "0xe7f1f9097142cd1710c8f2ac36ac0d4db63fd05e",
+      "collateral": "0x92a6a01b07984de46c24e8eba248449beb8b1dcb",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24977072,
+      "tx": "0x6416bae126c7f803ec2a7c695383b0f888f759c435f84290360d2ab7c0484e56",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x9d08e943828da4bcc9681eda5d7e4d4994cc24b8",
+      "collateral": "0x657d9aba1dbb59e53f9f3ecaa878447dcfc96dcb",
+      "debt": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "block": 24990942,
+      "tx": "0x61f69bcb897327a60629962d7548ce5ca0d517228125d56f5ed8eeb67750f053",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x42dab0fa47f88460118ff44f50bba197441b913f",
+      "collateral": "0xfedc5f4a6c38211c1338aa411018dfaf26612c08",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24991682,
+      "tx": "0x2f237eab39e8fcb64138bb59cd055cebd84746b2c7156cf257b02c7dea819e1b",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x0d9cc758b53171c785a74d89d0d994d6fdcb74b0",
+      "collateral": "0xfedc5f4a6c38211c1338aa411018dfaf26612c08",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24991687,
+      "tx": "0x6d7bea41a9f709ad96d367deaf96c7a9bc6413dbc441240e3e7abd2b5274415d",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xd34e2de6d52b9336bc4f53978da66b7ceee56ec1",
+      "collateral": "0x0e397938c1aa0680954093495b70a9f5e2249aba",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24991689,
+      "tx": "0xee2d2821e69ce5f8fb1775abda7b6a2ab81a09a3d43fd342319b14862118f68f",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xbb9d063d37e07998317ecdcec6fc099ea034d60f",
+      "collateral": "0x0e397938c1aa0680954093495b70a9f5e2249aba",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 24991690,
+      "tx": "0x98311ee0acb60a041177c9e69d2245b4bcf0f09a0f4ef91f7178453f7c2a1845",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x02d59e7c407ca565bacb0cdb1929d678786eb2af",
+      "collateral": "0x5a19fa369f2895dcd8d2cee62e4ceae58ef92bbb",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25020747,
+      "tx": "0x7465fb3323e275aced2e9899002198be613f14e3f1047f290a66ebdd367119ad",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xbfa682814848b2cd6fd7d8709ed4de0ea3589091",
+      "collateral": "0x82b853db31f025858792d8fa969f2a1dc245c179",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25046981,
+      "tx": "0x47e6336d1e2fded49c28fd8fd4cd78a871732b3fdf57b641e389d8a2589aa807",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xe840d19489fc6b8172c8190c8814091e29cac473",
+      "collateral": "0x3a0f4beeb1bb41bb545a1ce54b905fa13c162e34",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25046986,
+      "tx": "0x4f2bde64a80fe7efea8fccc8c6d978e63e20d267828d3bfc9232e06a63084645",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xdf87d8125ac99ac9a1275bffd6bb3b9295ae5bac",
+      "collateral": "0x1a69154f6f6247e4457332860fb173251a36e03f",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25046990,
+      "tx": "0x8a2d444bcab4ed2339da349ab4478ab701780c1bfd7ea0a9d18bce1aae1a2849",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xb42e5a5cddc97b1e459723f012ce99269fc3efb7",
+      "collateral": "0xfaa9a0e1db9e22ae3a20b2b58a68dc24d053d066",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25106401,
+      "tx": "0x01aae19f446fe2fd3763eb34b0d9f2b7beddce98b4f18337b467fac23136ca8e",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x5fba8ea801ea1cf389a50e1379bad614908c5360",
+      "collateral": "0x2d433b943fb8c015ae409444b7f960ed288082b4",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25118910,
+      "tx": "0x13061ccddd668959aa6596c8c7031e8b52e9eaaf30aa10ed9c931975082ab520",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x68d6fdec9e8af84b0b8241519f488177bafd43fc",
+      "collateral": "0x2d433b943fb8c015ae409444b7f960ed288082b4",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25118976,
+      "tx": "0x8fc4fedce939a487bae51e4a1f4f340d13aacfdf958ebe9d6596aeae7027fece",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x1d6b083288fb63b5f3a32fdb6157be5fd32940e8",
+      "collateral": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25127351,
+      "tx": "0x063b725f1a371d5a58e31d53b5743660e29e8de8f06c31f1c6527dc56cc1a8ef",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xf61d02ae5d19fa11fc825dc565cfaf264720f6c4",
+      "collateral": "0x2d433b943fb8c015ae409444b7f960ed288082b4",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25184458,
+      "tx": "0xc6759373d3442ddb03c205c7755bc9308d0f21fa864fc74a668640468dcd1034",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x546c6395be470faea356706d66c89429ee0d1ef4",
+      "collateral": "0xfaa9a0e1db9e22ae3a20b2b58a68dc24d053d066",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25184460,
+      "tx": "0xd7c9f8d02146608b0cde5dc13fa560f295ce629d7a6aa57d2c118af8508496d9",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x4a640c87d048dbcdb1f27e1a5882fb7947446e7d",
+      "collateral": "0xbf4e3fbe8b60062a00c7a6b1d97d0d49c2971a19",
+      "debt": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "block": 25326774,
+      "tx": "0x7a83c114e74ba2c49bc19f459d0bf3c1e024f5cbbf43282d72ae297658b3cf97",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x8896204f4c3948c939bcc556ad2361904d9a72aa",
+      "collateral": "0xecfafdc7741323a945a163ed068b5a3c43483957",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25341476,
+      "tx": "0x80bbafef931b3889a2fc1f991fc1e96880252545fcd0efe07e10f0c29579883b",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x17fbf5883ef9a8e0a756de8fdc95a4b5e20a3da8",
+      "collateral": "0xa7da92685ea436276b2e87ae12e5ee6dabad5bb5",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25471522,
+      "tx": "0xa525d7caa1ed4ec3537a42a4e826cf4fd70adc1ccd4f1d268a361a98aae04986",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x57e92d2c565baf64958a4fc820563621dfb8f88d",
+      "collateral": "0x66182442522d3049a941035190c315379c959250",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25471524,
+      "tx": "0xd0a62b9cb4f5bd8bcfbc9fde002cff3ef207bd829494559c0eaa3d5525e530c7",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0xb7cf2714e3be17ea4082a4528076a97a8f3f4fc4",
+      "collateral": "0x66182442522d3049a941035190c315379c959250",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25549303,
+      "tx": "0x1559fe43de0028b964ae4ce9479e0a88976dfd7a81b3846ee8eb2925b47468a5",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x7a708678a40feed9ee43a83e594b29faf9ca0d12",
+      "collateral": "0xa7da92685ea436276b2e87ae12e5ee6dabad5bb5",
+      "debt": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "block": 25549304,
+      "tx": "0x078baedd2fc49201e0429e4f1889c2ba0518a96132a87fd8966c191b8c825a18",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x163c7607d9838793af8db2c6940cf275d503b379",
+      "collateral": "0xbf4e3fbe8b60062a00c7a6b1d97d0d49c2971a19",
+      "debt": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "block": 25571135,
+      "tx": "0x1d34e176117c0fd5a39699a5a0f804804b4ee2199a2297ac3b25156caf19e775",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    },
+    {
+      "market": "0x6c510aae362d45a35ce60321a3f2e44ea4ea0abe",
+      "collateral": "0xbf4e3fbe8b60062a00c7a6b1d97d0d49c2971a19",
+      "debt": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "block": 25594012,
+      "tx": "0x1aec9285d9dd497cda4910fce5ab58e692de204bfd872439d0f680bceafe4ee0",
+      "topic0": "0x3f544a0e66146e1c515b04e3d00d07fabc299aa08db26f13ae0a2e3797503286"
+    }
+  ]
+}
